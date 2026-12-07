@@ -1,0 +1,204 @@
+{
+  "id": "15",
+  "num": "15",
+  "title": "Past Simple — база, глаголы и домашка",
+  "date": "07.12",
+  "summary": "Фокус одного урока без перегруза: только Past Simple (правильные глаголы -ed/-ied/-yed, частые неправильные глаголы, отрицания didn't + V1, вопросы Did + V1, was/were без did) + 10 ключевых чанков из Outcomes 3rd Pre-Int Vocabulary Builder (Unit 3: Getting there / Sorry, I'm late).",
+  "theory": [
+    {
+      "h": "1. Правильные глаголы в Past Simple (+ed / -ied / -yed)",
+      "text": [
+        "Для завершённых действий в прошлом к правильным глаголам добавляем **-ed**: `watch → watched`, `visit → visited`, `finish → finished`.",
+        "Если глагол кончается на **-e**, добавляем только **-d**: `arrive → arrived`, `use → used`.",
+        "Если перед **-y** стоит **согласная**, меняем `y → ied`: `study → studied`, `try → tried`. Если **гласная**, `y` остаётся: `play → played`, `stay → stayed`.",
+        "Короткий закрытый слог удваивает последнюю согласную: `stop → stopped`, `fit → fitted`."
+      ],
+      "ex": [
+        ["Yesterday I watched a film with my sister.", "Вчера я посмотрел фильм с сестрой."],
+        ["She studied French at school two years ago.", "Она учила французский в школе два года назад."],
+        ["The children played football in the park.", "Дети играли в футбол в парке."]
+      ],
+      "warn": [
+        "stay → stayed (перед y гласная a, поэтому НЕ staied!), но try → tried (перед y согласная r)."
+      ],
+      "practice": {
+        "q": "Поставь в Past Simple: He (stop) the car near the shop.",
+        "a": "He stopped the car near the shop."
+      }
+    },
+    {
+      "h": "2. Частые неправильные глаголы (V2)",
+      "text": [
+        "Неправильные глаголы нужно запомнить во второй форме (V2) — она используется **только в утверждениях**.",
+        "**Главные глаголы из домашки:** `go → went`, `see → saw`, `eat → ate`, `buy → bought`, `come → came`, `know → knew`, `meet → met`, `write → wrote`, `take → took`, `speak → spoke`, `find → found`, `have → had`, `spend → spent`."
+      ],
+      "ex": [
+        ["I went to Italy last summer.", "Я ездил в Италию прошлым летом."],
+        ["He bought a new phone last month.", "Он купил новый телефон в прошлом месяце."],
+        ["We took a taxi to the airport.", "Мы взяли такси до аэропорта."]
+      ],
+      "warn": [
+        "Не добавляйте -ed к неправильным глаголам: went (а не goed), bought (а не buyed)."
+      ],
+      "practice": {
+        "q": "Поставь в Past Simple: She (write) a long letter.",
+        "a": "She wrote a long letter."
+      }
+    },
+    {
+      "h": "3. Отрицания и вопросы с действием: did / didn't + V1",
+      "text": [
+        "Как только появляется помощник **did** или **didn't**, основной глагол возвращается в **первую форму (V1)** без `-ed` и без V2!",
+        "**Отрицание:** Кто + `didn't` + V1.",
+        "**Вопрос:** (Where / When / What / How many) + `did` + кто + V1?",
+        "**Вопрос к подлежащему (Who?):** `Who cooked dinner?` (без did)."
+      ],
+      "ex": [
+        ["We didn't enjoy the party very much.", "Нам не очень понравилась вечеринка."],
+        ["Did you finish your homework?", "Ты закончил домашнюю работу?"],
+        ["Where did she go?", "Куда она пошла?"]
+      ],
+      "warn": [
+        "We didn't went → We didn't go. Did you saw? → Did you see? Where you did go? → Where did you go?"
+      ],
+      "practice": {
+        "q": "Сделай отрицание: She found her keys.",
+        "a": "She didn't find her keys."
+      }
+    },
+    {
+      "h": "4. Глагол to be в прошлом: was / were (без did!)",
+      "text": [
+        "Когда в предложении нет действия (описываем состояние, место, кем/где кто-то был), используем **was** (`I / he / she / it`) или **were** (`you / we / they`).",
+        "С **was / were** помощник **did НЕ нужен**: отрицание `wasn't / weren't`, вопрос `Was / Were + кто?`.",
+        "Для модального `can` прошедшее отрицание — `couldn't` (а не `didn't can`)."
+      ],
+      "ex": [
+        ["I was at home last night.", "Я был дома вчера вечером."],
+        ["They weren't at home yesterday.", "Их не было дома вчера."],
+        ["She couldn't open the door.", "Она не смогла открыть дверь."]
+      ],
+      "warn": [
+        "I was watched a film → I watched a film (was не ставим перед обычным глаголом в Past Simple)."
+      ],
+      "practice": {
+        "q": "Сделай отрицание: They were at home yesterday.",
+        "a": "They weren't at home yesterday."
+      }
+    }
+  ],
+  "vocab": [
+    {"en": "my alarm didn't go off", "ru": "мой будильник не прозвенел", "tr": "[май э-ла́м ди́-дэнт гоу оф]", "ex": "My alarm didn't go off, so I woke up late."},
+    {"en": "miss my connection", "ru": "пропустить пересадку", "tr": "[мис май кэ-нэ́к-шэн]", "ex": "The first train was late, so I missed my connection."},
+    {"en": "lose my wallet", "ru": "потерять кошелёк", "tr": "[луз май уо́-лит]", "ex": "I lost my wallet and had to call my bank."},
+    {"en": "have a family emergency", "ru": "случилось семейное ЧП", "tr": "[хэв э фэ́-ми-ли и-мё-джэн-си]", "ex": "I had a family emergency this morning."},
+    {"en": "the bus broke down", "ru": "автобус сломался", "tr": "[зэ бас броук да́ун]", "ex": "The bus broke down and I walked the rest of the way."},
+    {"en": "take a wrong turning", "ru": "повернуть не туда", "tr": "[тэйк э рон тё-нин]", "ex": "I got lost — I think I took a wrong turning."},
+    {"en": "my train was delayed", "ru": "мой поезд задержался", "tr": "[май трэйн уоз ди-лэ́йд]", "ex": "My train was delayed and I arrived half an hour late."},
+    {"en": "didn't notice the time", "ru": "не заметил время", "tr": "[ди́-дэнт но́у-тис зэ тайм]", "ex": "I watched basketball and didn't notice the time."},
+    {"en": "get off the bus", "ru": "выйти из автобуса", "tr": "[гэт оф зэ бас]", "ex": "I got off the bus at the wrong stop."},
+    {"en": "manage to do something", "ru": "суметь / справиться сделать что-то", "tr": "[мэ́-нидж ту ду са́м-син]", "ex": "Did you manage to do the homework?"}
+  ],
+  "l2": [
+    {"q": "Yesterday I ___ a film with my sister.", "o": ["watched", "was watched", "watch"], "a": 0, "why": "Правильный глагол в утверждении Past Simple: watch + ed.", "hint": "Exercise 1 (regular verbs)"},
+    {"q": "She ___ French at school two years ago.", "o": ["studyed", "studied", "studies"], "a": 1, "why": "Перед -y стоит согласная d, поэтому y → ied: studied.", "hint": "Exercise 1 (regular verbs)"},
+    {"q": "He ___ the car near the shop.", "o": ["stoped", "stopped", "stop"], "a": 1, "why": "Короткий закрытый слог — согласная p удваивается: stopped.", "hint": "Exercise 1 (regular verbs)"},
+    {"q": "The children ___ football in the park.", "o": ["plaied", "played", "play"], "a": 1, "why": "Перед -y стоит гласная a, поэтому y сохраняется: played.", "hint": "Exercise 1 (regular verbs)"},
+    {"q": "We ___ the party very much.", "o": ["didn't enjoyed", "didn't enjoy", "not enjoyed"], "a": 1, "why": "Отрицание в Past Simple: didn't + V1 (enjoy).", "hint": "Exercise 1 (regular verbs)"},
+    {"q": "I ___ to Italy last summer.", "o": ["goed", "went", "go"], "a": 1, "why": "Неправильный глагол: go → went.", "hint": "Exercise 2 (irregular verbs)"},
+    {"q": "He ___ a new phone last month.", "o": ["buyed", "bought", "buy"], "a": 1, "why": "Неправильный глагол: buy → bought.", "hint": "Exercise 2 (irregular verbs)"},
+    {"q": "I ___ the answer.", "o": ["didn't knew", "didn't know", "not knew"], "a": 1, "why": "После didn't всегда первая форма V1: didn't know.", "hint": "Exercise 2 (irregular verbs)"},
+    {"q": "___ your friends yesterday?", "o": ["Did you met", "Did you meet", "You met"], "a": 1, "why": "Вопрос в Past Simple: Did + you + V1 (meet).", "hint": "Exercise 2 (irregular verbs)"},
+    {"q": "She ___ open the door.", "o": ["didn't can", "couldn't", "wasn't can"], "a": 1, "why": "Прошедшее отрицание от can — couldn't (не didn't can).", "hint": "Exercise 5 (mistakes)"}
+  ],
+  "l3": [
+    {"q": "We ___ (visit) our grandparents last weekend.", "a": ["visited"], "hint": "Правильный глагол + ed.", "why": "visit → visited."},
+    {"q": "They ___ (arrive) at the station at 7 o'clock.", "a": ["arrived"], "hint": "Оканчивается на -e, добавляем -d.", "why": "arrive → arrived."},
+    {"q": "I ___ (try) to call you three times.", "a": ["tried"], "hint": "Согласная r + y → ied.", "why": "try → tried."},
+    {"q": "She ___ (see) a big dog in the garden.", "a": ["saw"], "hint": "Неправильный глагол see (V2).", "why": "see → saw."},
+    {"q": "We ___ (eat) pizza for dinner.", "a": ["ate"], "hint": "Неправильный глагол eat (V2).", "why": "eat → ate."},
+    {"q": "They ___ (come) home very late.", "a": ["came"], "hint": "Неправильный глагол come (V2).", "why": "come → came."},
+    {"q": "She ___ (write) a long letter to her friend.", "a": ["wrote"], "hint": "Неправильный глагол write (V2).", "why": "write → wrote."},
+    {"q": "We ___ (take) a taxi to the airport.", "a": ["took"], "hint": "Неправильный глагол take (V2).", "why": "take → took."},
+    {"q": "He ___ (not / speak) to me at the meeting.", "a": ["didn't speak", "did not speak"], "hint": "Отрицание didn't + V1.", "why": "didn't speak."},
+    {"q": "She ___ (not / want) to go home.", "a": ["didn't want", "did not want"], "hint": "Отрицание didn't + V1.", "why": "didn't want."}
+  ],
+  "l4": [
+    {"en": "Did you finish your homework?", "ru": "Ты закончил домашнюю работу?", "why": "Did + you + V1 finish."},
+    {"en": "Where did she go?", "ru": "Куда она пошла?", "why": "Специальный вопрос: Where + did + she + V1 go."},
+    {"en": "How many tickets did they buy?", "ru": "Сколько билетов они купили?", "why": "How many tickets + did + they + V1 buy."},
+    {"en": "When did he arrive?", "ru": "Когда он приехал?", "why": "When + did + he + V1 arrive."},
+    {"en": "What did we see?", "ru": "Что мы увидели?", "why": "What + did + we + V1 see."},
+    {"en": "Who cooked dinner?", "ru": "Кто приготовил ужин?", "why": "Вопрос к подлежащему Who — без did, сразу V2."},
+    {"en": "They weren't at home yesterday.", "ru": "Их не было дома вчера.", "why": "Отрицание с to be: weren't (без did)."},
+    {"en": "She didn't find her keys under the sofa.", "ru": "Она не нашла ключи под диваном.", "why": "didn't + V1 find (не found)."}
+  ],
+  "l5": [
+    {"ru": "Я был дома вчера вечером.", "a": ["I was at home last night.", "I was at home yesterday evening."], "why": "Нет действия → to be в прошлом: I was at home."},
+    {"ru": "Она не пришла на вечеринку.", "a": ["She didn't come to the party.", "She did not come to the party."], "why": "Отрицание в Past Simple: didn't + V1 come."},
+    {"ru": "Ты видел этот фильм?", "a": ["Did you see this film?", "Did you see this movie?"], "why": "Вопрос в Past Simple: Did + you + V1 see."},
+    {"ru": "Мы жили в Москве два года.", "a": ["We lived in Moscow for two years.", "We lived in Moscow two years."], "why": "Правильный глагол live → lived."},
+    {"ru": "Он не любил кофе в детстве.", "a": ["He didn't like coffee in childhood.", "He didn't like coffee when he was a child.", "He did not like coffee as a child."], "why": "Отрицание: didn't + V1 like."},
+    {"ru": "Он не завтракал в 8 часов.", "a": ["He didn't have breakfast at 8 o'clock.", "He didn't have breakfast at eight o'clock."], "why": "had в отрицании возвращается в have: didn't have."}
+  ],
+  "l6": [
+    {"q": "What did you do last weekend?", "ru": "Что ты делал на прошлых выходных?", "start": "Last weekend I…", "model": "Last weekend I stayed at home and met my friends on Sunday."},
+    {"q": "Where did you go on your last holiday?", "ru": "Куда ты ездил в последний отпуск?", "start": "On my last holiday I went to…", "model": "On my last holiday I went to Italy and visited many interesting places."},
+    {"q": "What did you eat yesterday?", "ru": "Что ты ел вчера?", "start": "Yesterday I ate…", "model": "Yesterday I had breakfast at 8 o'clock and ate pizza for dinner."},
+    {"q": "Did you watch anything interesting last week?", "ru": "Ты смотрел что-нибудь интересное на прошлой неделе?", "start": "Yes, I watched… / No, I didn't…", "model": "Yes, I watched a great film with my sister last week."},
+    {"q": "What was the best thing that happened to you last month?", "ru": "Что лучшего случилось с тобой в прошлом месяце?", "start": "The best thing was…", "model": "The best thing was when I got a new client and went to a nice restaurant."}
+  ],
+  "fix": [
+    {"wrong": "She goed to the park yesterday.", "ru": "Она ходила в парк вчера.", "a": ["She went to the park yesterday."], "why": "go — неправильный глагол: went (не goed)."},
+    {"wrong": "We didn't went to school on Monday.", "ru": "Мы не ходили в школу в понедельник.", "a": ["We didn't go to school on Monday."], "why": "После didn't нужна первая форма V1: didn't go."},
+    {"wrong": "Did you saw him last night?", "ru": "Ты видел его вчера вечером?", "a": ["Did you see him last night?"], "why": "После Did нужна первая форма V1: Did you see."},
+    {"wrong": "He buyed a new car last week.", "ru": "Он купил новую машину на прошлой неделе.", "a": ["He bought a new car last week."], "why": "buy — неправильный глагол: bought (не buyed)."},
+    {"wrong": "I was watched a film yesterday.", "ru": "Я смотрел фильм вчера.", "a": ["I watched a film yesterday."], "why": "was не ставим перед обычным глаголом в Past Simple."},
+    {"wrong": "They didn't liked the food.", "ru": "Им не понравилась еда.", "a": ["They didn't like the food."], "why": "После didn't убираем -ed: didn't like."},
+    {"wrong": "Where you did go last weekend?", "ru": "Куда ты ходил на прошлых выходных?", "a": ["Where did you go last weekend?"], "why": "Порядок слов в вопросе: Where + did + you + go."},
+    {"wrong": "She didn't can open the door.", "ru": "Она не смогла открыть дверь.", "a": ["She couldn't open the door."], "why": "Прошедшее отрицание от can — couldn't."}
+  ],
+  "homework": [
+    {"en": "my alarm didn't go off", "ru": "мой будильник не прозвенел", "pr": "май э-ла́м ди́-дэнт гоу оф", "rule": "didn't + V1 go; go off — прозвенеть (о будильнике).", "ex": "My alarm didn't go off, so I woke up late.", "exru": "Мой будильник не прозвенел, поэтому я поздно проснулся."},
+    {"en": "miss my connection", "ru": "пропустить пересадку", "pr": "мис май кэ-нэ́к-шэн", "rule": "miss (V2 missed) — пропустить транспорт/пересадку.", "ex": "The first train was late, so I missed my connection.", "exru": "Первый поезд опоздал, поэтому я пропустил пересадку."},
+    {"en": "the bus broke down", "ru": "автобус сломался", "pr": "зэ бас броук да́ун", "rule": "break down → broke down (неправильный глагол).", "ex": "The bus broke down and I walked the rest of the way.", "exru": "Автобус сломался, и остаток пути я прошёл пешком."},
+    {"en": "take a wrong turning", "ru": "повернуть не туда", "pr": "тэйк э рон тё-нин", "rule": "take → took (неправильный глагол).", "ex": "I got lost — I think I took a wrong turning.", "exru": "Я заблудился — кажется, повернул не туда."},
+    {"en": "my train was delayed", "ru": "мой поезд задержался", "pr": "май трэйн уоз ди-лэ́йд", "rule": "was delayed — был задержан (с глаголом to be).", "ex": "My train was delayed and I arrived half an hour late.", "exru": "Мой поезд задержался, и я приехал на полчаса позже."},
+    {"en": "didn't notice the time", "ru": "не заметил время", "pr": "ди́-дэнт но́у-тис зэ тайм", "rule": "didn't + V1 notice (без -d).", "ex": "I watched basketball and didn't notice the time.", "exru": "Я смотрел баскетбол и не заметил время."},
+    {"en": "get off the bus", "ru": "выйти из автобуса", "pr": "гэт оф зэ бас", "rule": "get off → got off (выйти из общественного транспорта).", "ex": "I got off the bus at the wrong stop.", "exru": "Я вышел из автобуса не на той остановке."},
+    {"en": "manage to do something", "ru": "суметь сделать что-то", "pr": "мэ́-нидж ту ду са́м-син", "rule": "manage → managed; после manage всегда to + V1.", "ex": "Did you manage to do the homework?", "exru": "Тебе удалось сделать домашнюю работу?"}
+  ],
+  "homeworkInstructions": "Домашка урока 15: 1) Повторить 8 чанков (Getting there / Sorry, I'm late); 2) Пройти Past Simple (Exercise 1–6); 3) Подготовить устные ответы на 5 вопросов (Exercise 7).",
+  "homeworkPractice": {
+    "h1": [
+      {"q": "my alarm didn't go off", "o": ["мой будильник не прозвенел", "автобус сломался", "выйти из автобуса"], "a": 0, "why": "go off — сработать (о будильнике)."},
+      {"q": "the bus broke down", "o": ["автобус сломался", "мой поезд задержался", "повернуть не туда"], "a": 0, "why": "break down → broke down — сломаться."},
+      {"q": "take a wrong turning", "o": ["повернуть не туда", "пропустить пересадку", "не заметил время"], "a": 0, "why": "wrong turning — неверный поворот."},
+      {"q": "get off the bus", "o": ["выйти из автобуса", "сесть в автобус", "суметь сделать"], "a": 0, "why": "get off — выйти из транспорта."}
+    ],
+    "h2": [
+      {"q": "My alarm did not ___ off.", "o": ["go", "went", "going"], "a": 0, "why": "После did not нужен V1 go.", "hint": "Мой будильник не прозвенел."},
+      {"q": "Yesterday I ___ a film with my sister.", "o": ["watched", "was watched", "watch"], "a": 0, "why": "Правильный глагол в Past Simple: watched.", "hint": "Exercise 1."},
+      {"q": "He ___ a new phone last month.", "o": ["buyed", "bought", "buy"], "a": 1, "why": "buy → bought (неправильный глагол).", "hint": "Exercise 2."},
+      {"q": "She ___ open the door.", "o": ["didn't can", "couldn't", "wasn't can"], "a": 1, "why": "Прошедшее отрицание от can — couldn't.", "hint": "Exercise 5."}
+    ],
+    "h3": [
+      {"q": "She ___ (study) French two years ago.", "a": ["studied"], "hint": "Согласная d + y → ied.", "why": "study → studied."},
+      {"q": "I ___ (go) to Italy last summer.", "a": ["went"], "hint": "go в Past Simple.", "why": "go → went."},
+      {"q": "We ___ (not / enjoy) the party.", "a": ["didn't enjoy", "did not enjoy"], "hint": "didn't + V1.", "why": "didn't enjoy."},
+      {"q": "They ___ (not / be) at home yesterday.", "a": ["weren't", "were not"], "hint": "to be в прошлом (множ. ч.).", "why": "weren't."}
+    ],
+    "h4": [
+      {"en": "Where did she go?", "ru": "Куда она пошла?", "why": "Where + did + she + V1 go."},
+      {"en": "We didn't go to school on Monday.", "ru": "Мы не ходили в школу в понедельник.", "why": "didn't + V1 go (не went)."},
+      {"en": "Did you see him last night?", "ru": "Ты видел его вчера вечером?", "why": "Did + you + V1 see (не saw)."},
+      {"en": "I was at home last night.", "ru": "Я был дома вчера вечером.", "why": "to be в прошлом: was."}
+    ],
+    "h5": [
+      {"ru": "Я был дома вчера вечером.", "a": ["I was at home last night.", "I was at home yesterday evening."], "why": "I was at home (без did)."},
+      {"ru": "Она не пришла на вечеринку.", "a": ["She didn't come to the party.", "She did not come to the party."], "why": "didn't + V1 come."},
+      {"ru": "Ты видел этот фильм?", "a": ["Did you see this film?", "Did you see this movie?"], "why": "Did + you + V1 see."},
+      {"ru": "Мы жили в Москве два года.", "a": ["We lived in Moscow for two years.", "We lived in Moscow two years."], "why": "live → lived."}
+    ]
+  }
+}

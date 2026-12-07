@@ -30254,5 +30254,548 @@
       "ru": "Наконец я обратил внимание на время.",
       "source": "14/related-original-example"
     }
+  },
+  "15/l3:0": {
+    "accept": [
+      "visited"
+    ],
+    "bad": [],
+    "why": "visit → visited.",
+    "example": {
+      "en": "We visited (visit) our grandparents last weekend.",
+      "ru": "Правильный глагол + ed.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:1": {
+    "accept": [
+      "arrived"
+    ],
+    "bad": [],
+    "why": "arrive → arrived.",
+    "example": {
+      "en": "They arrived (arrive) at the station at 7 o'clock.",
+      "ru": "Оканчивается на -e, добавляем -d.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:2": {
+    "accept": [
+      "tried"
+    ],
+    "bad": [],
+    "why": "try → tried.",
+    "example": {
+      "en": "I tried (try) to call you three times.",
+      "ru": "Согласная r + y → ied.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:3": {
+    "accept": [
+      "saw"
+    ],
+    "bad": [],
+    "why": "see → saw.",
+    "example": {
+      "en": "She saw (see) a big dog in the garden.",
+      "ru": "Неправильный глагол see (V2).",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:4": {
+    "accept": [
+      "ate"
+    ],
+    "bad": [],
+    "why": "eat → ate.",
+    "example": {
+      "en": "We ate (eat) pizza for dinner.",
+      "ru": "Неправильный глагол eat (V2).",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:5": {
+    "accept": [
+      "came"
+    ],
+    "bad": [],
+    "why": "come → came.",
+    "example": {
+      "en": "They came (come) home very late.",
+      "ru": "Неправильный глагол come (V2).",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:6": {
+    "accept": [
+      "wrote"
+    ],
+    "bad": [],
+    "why": "write → wrote.",
+    "example": {
+      "en": "She wrote (write) a long letter to her friend.",
+      "ru": "Неправильный глагол write (V2).",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:7": {
+    "accept": [
+      "took"
+    ],
+    "bad": [],
+    "why": "take → took.",
+    "example": {
+      "en": "We took (take) a taxi to the airport.",
+      "ru": "Неправильный глагол take (V2).",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:8": {
+    "accept": [
+      "didn't speak",
+      "did not speak"
+    ],
+    "bad": [],
+    "why": "didn't speak.",
+    "example": {
+      "en": "He didn't speak (not / speak) to me at the meeting.",
+      "ru": "Отрицание didn't + V1.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:9": {
+    "accept": [
+      "didn't want",
+      "did not want"
+    ],
+    "bad": [],
+    "why": "didn't want.",
+    "example": {
+      "en": "She didn't want (not / want) to go home.",
+      "ru": "Отрицание didn't + V1.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:0": {
+    "accept": [
+      "Did you finish your homework?"
+    ],
+    "bad": [],
+    "why": "Did + you + V1 finish.",
+    "example": {
+      "en": "Did you finish your homework?",
+      "ru": "Ты закончил домашнюю работу?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:1": {
+    "accept": [
+      "Where did she go?"
+    ],
+    "bad": [],
+    "why": "Специальный вопрос: Where + did + she + V1 go.",
+    "example": {
+      "en": "Where did she go?",
+      "ru": "Куда она пошла?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:2": {
+    "accept": [
+      "How many tickets did they buy?"
+    ],
+    "bad": [],
+    "why": "How many tickets + did + they + V1 buy.",
+    "example": {
+      "en": "How many tickets did they buy?",
+      "ru": "Сколько билетов они купили?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:3": {
+    "accept": [
+      "When did he arrive?"
+    ],
+    "bad": [],
+    "why": "When + did + he + V1 arrive.",
+    "example": {
+      "en": "When did he arrive?",
+      "ru": "Когда он приехал?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:4": {
+    "accept": [
+      "What did we see?"
+    ],
+    "bad": [],
+    "why": "What + did + we + V1 see.",
+    "example": {
+      "en": "What did we see?",
+      "ru": "Что мы увидели?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:5": {
+    "accept": [
+      "Who cooked dinner?"
+    ],
+    "bad": [],
+    "why": "Вопрос к подлежащему Who — без did, сразу V2.",
+    "example": {
+      "en": "Who cooked dinner?",
+      "ru": "Кто приготовил ужин?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:6": {
+    "accept": [
+      "They weren't at home yesterday."
+    ],
+    "bad": [],
+    "why": "Отрицание с to be: weren't (без did).",
+    "example": {
+      "en": "They weren't at home yesterday.",
+      "ru": "Их не было дома вчера.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l4:7": {
+    "accept": [
+      "She didn't find her keys under the sofa."
+    ],
+    "bad": [],
+    "why": "didn't + V1 find (не found).",
+    "example": {
+      "en": "She didn't find her keys under the sofa.",
+      "ru": "Она не нашла ключи под диваном.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l5:0": {
+    "accept": [
+      "I was at home last night.",
+      "I was at home yesterday evening."
+    ],
+    "bad": [],
+    "why": "Нет действия → to be в прошлом: I was at home.",
+    "example": {
+      "en": "I was at home last night.",
+      "ru": "Я был дома вчера вечером.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l5:1": {
+    "accept": [
+      "She didn't come to the party.",
+      "She did not come to the party."
+    ],
+    "bad": [],
+    "why": "Отрицание в Past Simple: didn't + V1 come.",
+    "example": {
+      "en": "She didn't come to the party.",
+      "ru": "Она не пришла на вечеринку.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l5:2": {
+    "accept": [
+      "Did you see this film?",
+      "Did you see this movie?"
+    ],
+    "bad": [],
+    "why": "Вопрос в Past Simple: Did + you + V1 see.",
+    "example": {
+      "en": "Did you see this film?",
+      "ru": "Ты видел этот фильм?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l5:3": {
+    "accept": [
+      "We lived in Moscow for two years.",
+      "We lived in Moscow two years."
+    ],
+    "bad": [],
+    "why": "Правильный глагол live → lived.",
+    "example": {
+      "en": "We lived in Moscow for two years.",
+      "ru": "Мы жили в Москве два года.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l5:4": {
+    "accept": [
+      "He didn't like coffee in childhood.",
+      "He didn't like coffee when he was a child.",
+      "He did not like coffee as a child."
+    ],
+    "bad": [],
+    "why": "Отрицание: didn't + V1 like.",
+    "example": {
+      "en": "He didn't like coffee in childhood.",
+      "ru": "Он не любил кофе в детстве.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l5:5": {
+    "accept": [
+      "He didn't have breakfast at 8 o'clock.",
+      "He didn't have breakfast at eight o'clock."
+    ],
+    "bad": [],
+    "why": "had в отрицании возвращается в have: didn't have.",
+    "example": {
+      "en": "He didn't have breakfast at 8 o'clock.",
+      "ru": "Он не завтракал в 8 часов.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:0": {
+    "accept": [
+      "She went to the park yesterday."
+    ],
+    "bad": [],
+    "why": "go — неправильный глагол: went (не goed).",
+    "example": {
+      "en": "She went to the park yesterday.",
+      "ru": "Она ходила в парк вчера.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:1": {
+    "accept": [
+      "We didn't go to school on Monday."
+    ],
+    "bad": [],
+    "why": "После didn't нужна первая форма V1: didn't go.",
+    "example": {
+      "en": "We didn't go to school on Monday.",
+      "ru": "Мы не ходили в школу в понедельник.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:2": {
+    "accept": [
+      "Did you see him last night?"
+    ],
+    "bad": [],
+    "why": "После Did нужна первая форма V1: Did you see.",
+    "example": {
+      "en": "Did you see him last night?",
+      "ru": "Ты видел его вчера вечером?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:3": {
+    "accept": [
+      "He bought a new car last week."
+    ],
+    "bad": [],
+    "why": "buy — неправильный глагол: bought (не buyed).",
+    "example": {
+      "en": "He bought a new car last week.",
+      "ru": "Он купил новую машину на прошлой неделе.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:4": {
+    "accept": [
+      "I watched a film yesterday."
+    ],
+    "bad": [],
+    "why": "was не ставим перед обычным глаголом в Past Simple.",
+    "example": {
+      "en": "I watched a film yesterday.",
+      "ru": "Я смотрел фильм вчера.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:5": {
+    "accept": [
+      "They didn't like the food."
+    ],
+    "bad": [],
+    "why": "После didn't убираем -ed: didn't like.",
+    "example": {
+      "en": "They didn't like the food.",
+      "ru": "Им не понравилась еда.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:6": {
+    "accept": [
+      "Where did you go last weekend?"
+    ],
+    "bad": [],
+    "why": "Порядок слов в вопросе: Where + did + you + go.",
+    "example": {
+      "en": "Where did you go last weekend?",
+      "ru": "Куда ты ходил на прошлых выходных?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/fix:7": {
+    "accept": [
+      "She couldn't open the door."
+    ],
+    "bad": [],
+    "why": "Прошедшее отрицание от can — couldn't.",
+    "example": {
+      "en": "She couldn't open the door.",
+      "ru": "Она не смогла открыть дверь.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h3:0": {
+    "accept": [
+      "studied"
+    ],
+    "bad": [],
+    "why": "study → studied.",
+    "example": {
+      "en": "She studied (study) French two years ago.",
+      "ru": "Согласная d + y → ied.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h3:1": {
+    "accept": [
+      "went"
+    ],
+    "bad": [],
+    "why": "go → went.",
+    "example": {
+      "en": "I went (go) to Italy last summer.",
+      "ru": "go в Past Simple.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h3:2": {
+    "accept": [
+      "didn't enjoy",
+      "did not enjoy"
+    ],
+    "bad": [],
+    "why": "didn't enjoy.",
+    "example": {
+      "en": "We didn't enjoy (not / enjoy) the party.",
+      "ru": "didn't + V1.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h3:3": {
+    "accept": [
+      "weren't",
+      "were not"
+    ],
+    "bad": [],
+    "why": "weren't.",
+    "example": {
+      "en": "They weren't (not / be) at home yesterday.",
+      "ru": "to be в прошлом (множ. ч.).",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h4:0": {
+    "accept": [
+      "Where did she go?"
+    ],
+    "bad": [],
+    "why": "Where + did + she + V1 go.",
+    "example": {
+      "en": "Where did she go?",
+      "ru": "Куда она пошла?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h4:1": {
+    "accept": [
+      "We didn't go to school on Monday."
+    ],
+    "bad": [],
+    "why": "didn't + V1 go (не went).",
+    "example": {
+      "en": "We didn't go to school on Monday.",
+      "ru": "Мы не ходили в школу в понедельник.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h4:2": {
+    "accept": [
+      "Did you see him last night?"
+    ],
+    "bad": [],
+    "why": "Did + you + V1 see (не saw).",
+    "example": {
+      "en": "Did you see him last night?",
+      "ru": "Ты видел его вчера вечером?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h4:3": {
+    "accept": [
+      "I was at home last night."
+    ],
+    "bad": [],
+    "why": "to be в прошлом: was.",
+    "example": {
+      "en": "I was at home last night.",
+      "ru": "Я был дома вчера вечером.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h5:0": {
+    "accept": [
+      "I was at home last night.",
+      "I was at home yesterday evening."
+    ],
+    "bad": [],
+    "why": "I was at home (без did).",
+    "example": {
+      "en": "I was at home last night.",
+      "ru": "Я был дома вчера вечером.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h5:1": {
+    "accept": [
+      "She didn't come to the party.",
+      "She did not come to the party."
+    ],
+    "bad": [],
+    "why": "didn't + V1 come.",
+    "example": {
+      "en": "She didn't come to the party.",
+      "ru": "Она не пришла на вечеринку.",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h5:2": {
+    "accept": [
+      "Did you see this film?",
+      "Did you see this movie?"
+    ],
+    "bad": [],
+    "why": "Did + you + V1 see.",
+    "example": {
+      "en": "Did you see this film?",
+      "ru": "Ты видел этот фильм?",
+      "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/h5:3": {
+    "accept": [
+      "We lived in Moscow for two years.",
+      "We lived in Moscow two years."
+    ],
+    "bad": [],
+    "why": "live → lived.",
+    "example": {
+      "en": "We lived in Moscow for two years.",
+      "ru": "Мы жили в Москве два года.",
+      "source": "Урок 15 — Past Simple"
+    }
   }
 }

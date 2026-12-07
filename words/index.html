@@ -133,6 +133,9 @@ button:focus-visible,.chip:focus-visible{outline:2.5px solid var(--tape);outline
     <h1 id="ttl">Одежда</h1>
     <span class="pack" id="pk">пачка 1</span>
   </header>
+  <div style="margin-bottom:8px">
+    <select id="packSelect" aria-label="Выбор пачки слов" style="width:100%;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.95rem"></select>
+  </div>
   <nav class="chips" id="packs" aria-label="Пачка слов"></nav>
   <nav class="chips" id="chips" aria-label="Режим"></nav>
   <main id="app"></main>
@@ -266,18 +269,28 @@ const store = {
 };
 let best = store.get(P.id+":best",{});
 let autoSay = store.get("clothes1:autosay",true);
+let hiddenWords = store.get("words:hidden",[]);
+function activeWords(pack){
+  const list = pack.words.filter(w=>!hiddenWords.includes(w.en));
+  return list.length ? list : pack.words;
+}
 function setPack(i){
-  saveRound(); P=PACKS[i]; W=P.words; best=store.get(P.id+":best",{});
+  saveRound(); P=PACKS[i]; W=activeWords(P); best=store.get(P.id+":best",{});
   mode="cards"; cardOrder=W.map((x,k)=>k); cardI=0; flipped=false; cardShuffled=false; Q=store.get(P.id+":draft",null); if(Q)mode=Q.mode;
   store.set('words:activeMode',mode);store.set("pack",i); render();
 }
 function renderPacks(){
+  const sel=document.getElementById("packSelect");
+  if(sel){
+    sel.innerHTML = PACKS.map((p,i)=>`<option value="${i}" ${p===P?"selected":""}>Пачка ${p.n} · ${p.title}</option>`).join("");
+  }
   document.getElementById("packs").innerHTML = PACKS.map((p,i)=>
     `<button class="chip" type="button" data-pack="${i}" aria-pressed="${p===P}">Пачка ${p.n} · ${p.title}</button>`).join("");
   document.getElementById("ttl").textContent=P.title;
   const reps=W.filter(w=>w.rep).length;
   document.getElementById("pk").textContent=`пачка ${P.n} · ${W.length-reps} новых${reps?` + ${reps} повтор`:""}`;
 }
+document.getElementById("packSelect").addEventListener("change",e=>setPack(+e.target.value));
 document.getElementById("packs").addEventListener("click",e=>{
   const c=e.target.closest("[data-pack]"); if(c)setPack(+c.dataset.pack);
 });
@@ -411,6 +424,8 @@ function renderCards(){
     <div class="toggles">
       <label><input type="checkbox" id="shuf" ${cardShuffled?"checked":""}> Перемешать</label>
       <label><input type="checkbox" id="auto" ${autoSay?"checked":""}> Озвучивать сразу</label>
+      <button class="btn" id="hideWord" type="button" style="padding:4px 10px;font-size:.82rem">Знаю (скрыть)</button>
+      ${hiddenWords.length?`<button class="btn" id="unhideAll" type="button" style="padding:4px 10px;font-size:.82rem">Вернуть скрытые (${hiddenWords.length})</button>`:""}
     </div>
   </div>`;
   const card=document.getElementById("card");
@@ -426,6 +441,13 @@ function renderCards(){
   document.getElementById("next").onclick=()=>{ if(cardI===W.length-1){mode="r1";startRound("r1");render();} else go(1); };
   document.getElementById("shuf").onchange=e=>{cardShuffled=e.target.checked;cardOrder=cardShuffled?shuffle(W.map((x,i)=>i)):W.map((x,i)=>i);cardI=0;flipped=false;renderCards();};
   document.getElementById("auto").onchange=e=>{autoSay=e.target.checked;store.set("clothes1:autosay",autoSay);};
+  document.getElementById("hideWord").onclick=()=>{
+    if(!hiddenWords.includes(w.en)){hiddenWords.push(w.en);store.set("words:hidden",hiddenWords);}
+    W=activeWords(P); cardOrder=W.map((x,i)=>i); if(cardI>=W.length)cardI=Math.max(0,W.length-1); flipped=false;
+    renderPacks(); renderCards(); toast(`Скрыто: ${w.en}`);
+  };
+  const ua=document.getElementById("unhideAll");
+  if(ua)ua.onclick=()=>{hiddenWords=[];store.set("words:hidden",[]);W=activeWords(P);cardOrder=W.map((x,i)=>i);cardI=0;flipped=false;renderPacks();renderCards();toast("Все слова возвращены");};
 }
 function go(d){
   const n=cardI+d; if(n<0||n>=W.length)return;
