@@ -55,7 +55,7 @@ button,input,textarea,select{max-width:100%;min-width:0}button{white-space:norma
 <div class="topline"><div class="brand">English Review <small>Outcomes Pre-Intermediate · <span id="brand-lesson">Урок 3</span></small></div>
 <div class="topactions"><button class="tiny" id="slow-btn" type="button">Озвучка 1×</button><select class="tiny" id="page-size" aria-label="Вопросов на экране"><option value="1">1 вопрос</option><option value="2">2 вопроса</option><option value="3">3 вопроса</option><option value="4">4 вопроса</option><option value="5">5 вопросов</option></select><button class="tiny" id="export-head" type="button">Экспорт</button></div></div>
 <label class="lesson-picker" for="lesson-select"><span>Урок</span><select id="lesson-select" aria-label="Выбери урок"></select></label>
-<a class="btn" href="#homework14" id="homework-link">Домашняя работа — урок 14 →</a><nav class="strip viewbar" id="view-nav" aria-label="Разделы и уровни"></nav>
+<a class="btn" href="#homework15" id="homework-link">Домашняя работа — урок 15 →</a><nav class="strip viewbar" id="view-nav" aria-label="Разделы и уровни"></nav>
 </header>
 <main><div class="intro"><div><div class="hint" id="eyebrow">Урок 3</div><h1 id="title">Работа из дома</h1></div><span class="tag">A2 → B1</span></div>
 <div class="storage-alert" id="storage-alert" hidden>Локальное хранилище сейчас недоступно: результаты сохранятся только до закрытия страницы. Открой сайт по HTTPS в обычном Safari.</div>
@@ -252,7 +252,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(b.id==='dialogue-read'){D.dialogueRevealed=true;persist();showHomework();}
  if(b.id==='dialogue-check'){if(L.dialogueQuestions.some((_,i)=>D.dialogueAnswers[i]===undefined||D.dialogueAnswers[i]==='')){el('homework-status').textContent='Сначала ответь на пять вопросов диалога; черновик сохранён.';return;}D.dialogueRevealed=true;persist();showHomework();}
 });
-window.addEventListener('hashchange',()=>{if(location.hash==='#homework13')navTab('homework');if(location.hash==='#homework14')navTab('homework14');});
+window.addEventListener('hashchange',()=>{if(location.hash==='#homework13')navTab('homework');if(location.hash==='#homework14')navTab('homework14');if(location.hash==='#homework15'){state.lesson='15';navTab('h1');}});
 
 
 function showConversation(){
@@ -362,6 +362,7 @@ window.addEventListener('error',e=>{const banner=el('error-banner');if(banner){b
 // Expose a read-only test hook to verify persistence and question selection in browser tests.
 if(location.hash==='#homework13'){state.lesson='13';state.tab='homework';}
 if(location.hash==='#homework14'){state.lesson='14';state.tab='homework14';}
+if(location.hash==='#homework15'){state.lesson='15';state.tab='h1';}
 window.__reviewDebug={getState:()=>JSON.parse(JSON.stringify(state)),lessonCount:records.length,storageOK:()=>storageOK};
 const footerObserver=new ResizeObserver(()=>{document.documentElement.style.setProperty('--review-footer-height',el('footer').hidden?'0px':el('footer').getBoundingClientRect().height+'px')});footerObserver.observe(el('footer'));
 function keyboardLayout(){const v=window.visualViewport;document.body.classList.toggle('keyboard-open',!!v&&innerHeight-v.height-v.offsetTop>140);}window.visualViewport?.addEventListener('resize',keyboardLayout);window.visualViewport?.addEventListener('scroll',keyboardLayout);
