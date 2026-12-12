@@ -6,33 +6,35 @@
   "summary": "Фокус одного урока без перегруза: только Past Simple (правильные глаголы -ed/-ied/-yed, частые неправильные глаголы, отрицания didn't + V1, вопросы Did + V1, was/were без did) + 10 ключевых чанков из Outcomes 3rd Pre-Int Vocabulary Builder (Unit 3: Getting there / Sorry, I'm late).",
   "theory": [
     {
-      "h": "1. Правильные глаголы в Past Simple (+ed / -ied / -yed)",
+      "h": "1. Когда -ed, а когда -ied (проверка за 3 секунды)",
       "text": [
-        "Для завершённых действий в прошлом к правильным глаголам добавляем **-ed**: `watch → watched`, `visit → visited`, `finish → finished`.",
-        "Если глагол кончается на **-e**, добавляем только **-d**: `arrive → arrived`, `use → used`.",
-        "Если перед **-y** стоит **согласная**, меняем `y → ied`: `study → studied`, `try → tried`. Если **гласная**, `y` остаётся: `play → played`, `stay → stayed`.",
-        "Короткий закрытый слог удваивает последнюю согласную: `stop → stopped`, `fit → fitted`."
+        "**Шаг 1. Слово кончается на -y? Посмотри на букву ПЕРЕД y:**",
+        "• Перед y **согласная** (d, r, l и др.) — y слабая, меняется на i: `study → studied`, `try → tried`, `carry → carried`, `cry → cried`.",
+        "• Перед y **гласная** (a, e, i, o, u) — гласная держит y на месте: `play → played`, `stay → stayed`, `enjoy → enjoyed`.",
+        "**Шаг 2. Уже есть -e в конце?** Просто допиши `-d`: `arrive → arrived`, `like → liked`.",
+        "**Шаг 3. Короткое слово (1 слог) на «согл + гл + согл»?** Удвой последнюю букву: `stop → stopped`, `plan → planned`.",
+        "**Как читать -ed вслух:** отдельный слог **[-ид]** звучит ТОЛЬКО после **t** и **d** (`visited`, `wanted`, `needed`). В остальных словах `e` не читается (`played` [плэйд], `stopped` [стопт], `called` [колд])."
       ],
       "ex": [
         [
-          "Yesterday I watched a film with my sister.",
-          "Вчера я посмотрел фильм с сестрой."
+          "study → studied (перед y согласная d)",
+          "try → tried (перед y согласная r)"
         ],
         [
-          "She studied French at school two years ago.",
-          "Она учила французский в школе два года назад."
+          "play → played (перед y гласная a)",
+          "stay → stayed (перед y гласная a)"
         ],
         [
-          "The children played football in the park.",
-          "Дети играли в футбол в парке."
+          "stop → stopped (короткое, удвоили p)",
+          "visited [ви́-зи-тид], но called [ко́лд]"
         ]
       ],
       "warn": [
-        "stay → stayed (перед y гласная a, поэтому НЕ staied!), но try → tried (перед y согласная r)."
+        "stay → stayed (НЕ staied!), enjoy → enjoyed (НЕ enjoied!), но carry → carried (НЕ carryed!)."
       ],
       "practice": {
-        "q": "Поставь в Past Simple: He (stop) the car near the shop.",
-        "a": "He stopped the car near the shop."
+        "q": "Напиши в прошлом времени: carry (нести) и stay (остаться).",
+        "a": "carried, stayed"
       }
     },
     {
@@ -427,6 +429,61 @@
       "a": 1,
       "why": "Прошедшее отрицание от can — couldn't (не didn't can).",
       "hint": "Exercise 5 (mistakes)"
+    },
+    {
+      "q": "We ___ at home yesterday. (stay)",
+      "o": [
+        "staied",
+        "stayed",
+        "stayd"
+      ],
+      "a": 1,
+      "why": "Перед -y стоит гласная a — буква y остаётся: stayed.",
+      "hint": "Гласная + y → -ed"
+    },
+    {
+      "q": "She ___ the heavy bag to the car. (carry)",
+      "o": [
+        "carryed",
+        "carried",
+        "carrid"
+      ],
+      "a": 1,
+      "why": "Перед -y стоит согласная r — меняем y на i + ed: carried.",
+      "hint": "Согласная + y → -ied"
+    },
+    {
+      "q": "We ___ the party very much! (enjoy)",
+      "o": [
+        "enjoied",
+        "enjoyed",
+        "enjoyd"
+      ],
+      "a": 1,
+      "why": "Перед -y стоит гласная o — буква y остаётся: enjoyed.",
+      "hint": "Гласная + y → -ed"
+    },
+    {
+      "q": "They ___ a trip to Italy last week. (plan)",
+      "o": [
+        "planed",
+        "planned",
+        "plannied"
+      ],
+      "a": 1,
+      "why": "Короткое слово на согл+гл+согл (p-l-a-n) — удваиваем n: planned.",
+      "hint": "Удвоение согласной"
+    },
+    {
+      "q": "The baby ___ all night. (cry)",
+      "o": [
+        "cryed",
+        "cried",
+        "crid"
+      ],
+      "a": 1,
+      "why": "Перед -y стоит согласная r — меняем y на i + ed: cried.",
+      "hint": "Согласная + y → -ied"
     }
   ],
   "l3": [
@@ -511,6 +568,46 @@
       ],
       "hint": "Отрицание didn't + V1.",
       "why": "didn't want."
+    },
+    {
+      "q": "I just ___ (stay) at home yesterday.",
+      "a": [
+        "stayed"
+      ],
+      "hint": "Перед y гласная a — y остаётся.",
+      "why": "Гласная + y → -ed: stayed."
+    },
+    {
+      "q": "She ___ (carry) the boxes upstairs.",
+      "a": [
+        "carried"
+      ],
+      "hint": "Перед y согласная r — меняем y на i.",
+      "why": "Согласная + y → -ied: carried."
+    },
+    {
+      "q": "We ___ (enjoy) the film last night.",
+      "a": [
+        "enjoyed"
+      ],
+      "hint": "Перед y гласная o — y остаётся.",
+      "why": "Гласная + y → -ed: enjoyed."
+    },
+    {
+      "q": "They ___ (plan) everything in advance.",
+      "a": [
+        "planned"
+      ],
+      "hint": "Короткое слово на согласную n — удваиваем.",
+      "why": "plan → planned."
+    },
+    {
+      "q": "He ___ (stop) the car near the shop.",
+      "a": [
+        "stopped"
+      ],
+      "hint": "Короткое слово на p — удваиваем.",
+      "why": "stop → stopped."
     }
   ],
   "l4": [

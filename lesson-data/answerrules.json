@@ -30264,7 +30264,7 @@
     "example": {
       "en": "We visited (visit) our grandparents last weekend.",
       "ru": "Правильный глагол + ed.",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:1": {
@@ -30276,7 +30276,7 @@
     "example": {
       "en": "They arrived (arrive) at the station at 7 o'clock.",
       "ru": "Оканчивается на -e, добавляем -d.",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:2": {
@@ -30288,7 +30288,7 @@
     "example": {
       "en": "I tried (try) to call you three times.",
       "ru": "Согласная r + y → ied.",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:3": {
@@ -30300,7 +30300,7 @@
     "example": {
       "en": "She saw (see) a big dog in the garden.",
       "ru": "Неправильный глагол see (V2).",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:4": {
@@ -30312,7 +30312,7 @@
     "example": {
       "en": "We ate (eat) pizza for dinner.",
       "ru": "Неправильный глагол eat (V2).",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:5": {
@@ -30324,7 +30324,7 @@
     "example": {
       "en": "They came (come) home very late.",
       "ru": "Неправильный глагол come (V2).",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:6": {
@@ -30336,7 +30336,7 @@
     "example": {
       "en": "She wrote (write) a long letter to her friend.",
       "ru": "Неправильный глагол write (V2).",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:7": {
@@ -30348,7 +30348,7 @@
     "example": {
       "en": "We took (take) a taxi to the airport.",
       "ru": "Неправильный глагол take (V2).",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:8": {
@@ -30361,7 +30361,7 @@
     "example": {
       "en": "He didn't speak (not / speak) to me at the meeting.",
       "ru": "Отрицание didn't + V1.",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l3:9": {
@@ -30374,7 +30374,7 @@
     "example": {
       "en": "She didn't want (not / want) to go home.",
       "ru": "Отрицание didn't + V1.",
-      "source": "Урок 15 — Past Simple"
+      "source": "Урок 15 — -ed / -ied"
     }
   },
   "15/l4:0": {
@@ -30796,6 +30796,66 @@
       "en": "We lived in Moscow for two years.",
       "ru": "Мы жили в Москве два года.",
       "source": "Урок 15 — Past Simple"
+    }
+  },
+  "15/l3:10": {
+    "accept": [
+      "stayed"
+    ],
+    "bad": [],
+    "why": "Гласная + y → -ed: stayed.",
+    "example": {
+      "en": "I just stayed (stay) at home yesterday.",
+      "ru": "Перед y гласная a — y остаётся.",
+      "source": "Урок 15 — -ed / -ied"
+    }
+  },
+  "15/l3:11": {
+    "accept": [
+      "carried"
+    ],
+    "bad": [],
+    "why": "Согласная + y → -ied: carried.",
+    "example": {
+      "en": "She carried (carry) the boxes upstairs.",
+      "ru": "Перед y согласная r — меняем y на i.",
+      "source": "Урок 15 — -ed / -ied"
+    }
+  },
+  "15/l3:12": {
+    "accept": [
+      "enjoyed"
+    ],
+    "bad": [],
+    "why": "Гласная + y → -ed: enjoyed.",
+    "example": {
+      "en": "We enjoyed (enjoy) the film last night.",
+      "ru": "Перед y гласная o — y остаётся.",
+      "source": "Урок 15 — -ed / -ied"
+    }
+  },
+  "15/l3:13": {
+    "accept": [
+      "planned"
+    ],
+    "bad": [],
+    "why": "plan → planned.",
+    "example": {
+      "en": "They planned (plan) everything in advance.",
+      "ru": "Короткое слово на согласную n — удваиваем.",
+      "source": "Урок 15 — -ed / -ied"
+    }
+  },
+  "15/l3:14": {
+    "accept": [
+      "stopped"
+    ],
+    "bad": [],
+    "why": "stop → stopped.",
+    "example": {
+      "en": "He stopped (stop) the car near the shop.",
+      "ru": "Короткое слово на p — удваиваем.",
+      "source": "Урок 15 — -ed / -ied"
     }
   }
 }
