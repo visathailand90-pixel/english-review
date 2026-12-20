@@ -35,7 +35,33 @@
       "practice": {
         "q": "Напиши в прошлом времени: carry (нести) и stay (остаться).",
         "a": "carried, stayed"
-      }
+      },
+      "table": [
+        [
+          "Проверка по концу слова",
+          "Примеры"
+        ],
+        [
+          "Согласная + y → -ied",
+          "study → studied, try → tried, carry → carried"
+        ],
+        [
+          "Гласная + y → -ed",
+          "play → played, stay → stayed, enjoy → enjoyed"
+        ],
+        [
+          "Уже есть -e → -d",
+          "arrive → arrived, like → liked"
+        ],
+        [
+          "1 слог (согл+гл+согл) → удвоение",
+          "stop → stopped, plan → planned"
+        ],
+        [
+          "Звук [-ид] вслух",
+          "ТОЛЬКО после t/d: visited, wanted, needed (но called [колд])"
+        ]
+      ]
     },
     {
       "h": "2. Частые неправильные глаголы (V2)",
@@ -63,7 +89,45 @@
       "practice": {
         "q": "Поставь в Past Simple: She (write) a long letter.",
         "a": "She wrote a long letter."
-      }
+      },
+      "table": [
+        [
+          "V1 (начальная)",
+          "V2 (прошедшее — только в утверждении)"
+        ],
+        [
+          "be / can",
+          "was, were / could (отриц. couldn't)"
+        ],
+        [
+          "go / come / see",
+          "went / came / saw"
+        ],
+        [
+          "buy / pay / cost",
+          "bought / paid / cost"
+        ],
+        [
+          "get / take / give",
+          "got / took / gave"
+        ],
+        [
+          "know / find out / hear",
+          "knew / found out / heard"
+        ],
+        [
+          "eat / have / spend",
+          "ate / had / spent"
+        ],
+        [
+          "write / speak / say / tell",
+          "wrote / spoke / said / told"
+        ],
+        [
+          "meet / forget",
+          "met / forgot"
+        ]
+      ]
     },
     {
       "h": "3. Отрицания и вопросы с действием: did / didn't + V1",
@@ -130,193 +194,225 @@
       "en": "my alarm didn't go off",
       "ru": "мой будильник не прозвенел",
       "tr": "[май э-ла́м ди́-дэнт гоу оф]",
-      "ex": "My alarm didn't go off, so I woke up late."
+      "ex": "My alarm didn't go off, so I woke up late.",
+      "pron": "май э-ла́м ди́-дэнт гоу оф"
     },
     {
       "en": "miss my connection",
       "ru": "пропустить пересадку",
       "tr": "[мис май кэ-нэ́к-шэн]",
-      "ex": "The first train was late, so I missed my connection."
+      "ex": "The first train was late, so I missed my connection.",
+      "pron": "мис май кэ-нэ́к-шэн"
     },
     {
       "en": "lose my wallet",
       "ru": "потерять кошелёк",
       "tr": "[луз май уо́-лит]",
-      "ex": "I lost my wallet and had to call my bank."
+      "ex": "I lost my wallet and had to call my bank.",
+      "pron": "луз май уо́-лит"
     },
     {
       "en": "have a family emergency",
       "ru": "случилось семейное ЧП",
       "tr": "[хэв э фэ́-ми-ли и-мё-джэн-си]",
-      "ex": "I had a family emergency this morning."
+      "ex": "I had a family emergency this morning.",
+      "pron": "хэв э фэ́-ми-ли и-мё-джэн-си"
     },
     {
       "en": "the bus broke down",
       "ru": "автобус сломался",
       "tr": "[зэ бас броук да́ун]",
-      "ex": "The bus broke down and I walked the rest of the way."
+      "ex": "The bus broke down and I walked the rest of the way.",
+      "pron": "зэ бас броук да́ун"
     },
     {
       "en": "take a wrong turning",
       "ru": "повернуть не туда",
       "tr": "[тэйк э рон тё-нин]",
-      "ex": "I got lost — I think I took a wrong turning."
+      "ex": "I got lost — I think I took a wrong turning.",
+      "pron": "тэйк э рон тё-нин"
     },
     {
       "en": "my train was delayed",
       "ru": "мой поезд задержался",
       "tr": "[май трэйн уоз ди-лэ́йд]",
-      "ex": "My train was delayed and I arrived half an hour late."
+      "ex": "My train was delayed and I arrived half an hour late.",
+      "pron": "май трэйн уоз ди-лэ́йд"
     },
     {
       "en": "didn't notice the time",
       "ru": "не заметил время",
       "tr": "[ди́-дэнт но́у-тис зэ тайм]",
-      "ex": "I watched basketball and didn't notice the time."
+      "ex": "I watched basketball and didn't notice the time.",
+      "pron": "ди́-дэнт но́у-тис зэ тайм"
     },
     {
       "en": "get off the bus",
       "ru": "выйти из автобуса",
       "tr": "[гэт оф зэ бас]",
-      "ex": "I got off the bus at the wrong stop."
+      "ex": "I got off the bus at the wrong stop.",
+      "pron": "гэт оф зэ бас"
     },
     {
       "en": "manage to do something",
       "ru": "суметь / справиться сделать что-то",
       "tr": "[мэ́-нидж ту ду са́м-син]",
-      "ex": "Did you manage to do the homework?"
+      "ex": "Did you manage to do the homework?",
+      "pron": "мэ́-нидж ту ду са́м-син"
     },
     {
       "en": "be → was / were",
       "ru": "быть (был / были)",
       "tr": "[би → уоз / уё]",
-      "ex": "I was at home last night. They were late."
+      "ex": "I was at home last night. They were late.",
+      "pron": "би → уоз / уё"
     },
     {
       "en": "go → went",
       "ru": "идти, ехать (пошёл)",
       "tr": "[гоу → уэнт]",
-      "ex": "I went to Italy last summer."
+      "ex": "I went to Italy last summer.",
+      "pron": "гоу → уэнт"
     },
     {
       "en": "see → saw",
       "ru": "видеть (видел)",
       "tr": "[си → со]",
-      "ex": "She saw a big dog in the garden."
+      "ex": "She saw a big dog in the garden.",
+      "pron": "си → со"
     },
     {
       "en": "buy → bought",
       "ru": "покупать (купил)",
       "tr": "[бай → бот]",
-      "ex": "He bought a new phone last month."
+      "ex": "He bought a new phone last month.",
+      "pron": "бай → бот"
     },
     {
       "en": "get → got",
       "ru": "получать, добираться (получил)",
       "tr": "[гэт → гот]",
-      "ex": "I got a new top yesterday."
+      "ex": "I got a new top yesterday.",
+      "pron": "гэт → гот"
     },
     {
       "en": "eat → ate",
       "ru": "есть (ел)",
       "tr": "[ит → эйт]",
-      "ex": "We ate pizza for dinner."
+      "ex": "We ate pizza for dinner.",
+      "pron": "ит → эйт"
     },
     {
       "en": "come → came",
       "ru": "приходить (пришёл)",
       "tr": "[кам → кэйм]",
-      "ex": "They came home very late."
+      "ex": "They came home very late.",
+      "pron": "кам → кэйм"
     },
     {
       "en": "know → knew",
       "ru": "знать (знал)",
       "tr": "[ноу → нью]",
-      "ex": "I knew the answer. I did not know it."
+      "ex": "I knew the answer. I did not know it.",
+      "pron": "ноу → нью"
     },
     {
       "en": "find out → found out",
       "ru": "узнавать (узнал)",
       "tr": "[файнд аут → фаунд аут]",
-      "ex": "I found out that there is no boxing."
+      "ex": "I found out that there is no boxing.",
+      "pron": "файнд аут → фаунд аут"
     },
     {
       "en": "meet → met",
       "ru": "встречать (встретил)",
       "tr": "[мит → мэт]",
-      "ex": "Did you meet your friends yesterday?"
+      "ex": "Did you meet your friends yesterday?",
+      "pron": "мит → мэт"
     },
     {
       "en": "write → wrote",
       "ru": "писать (написал)",
       "tr": "[райт → роут]",
-      "ex": "She wrote a long letter to her friend."
+      "ex": "She wrote a long letter to her friend.",
+      "pron": "райт → роут"
     },
     {
       "en": "take → took",
       "ru": "брать (взял)",
       "tr": "[тэйк → тук]",
-      "ex": "We took a taxi to the airport."
+      "ex": "We took a taxi to the airport.",
+      "pron": "тэйк → тук"
     },
     {
       "en": "speak → spoke",
       "ru": "говорить (говорил)",
       "tr": "[спик → споук]",
-      "ex": "He spoke to me at the meeting."
+      "ex": "He spoke to me at the meeting.",
+      "pron": "спик → споук"
     },
     {
       "en": "spend → spent",
       "ru": "тратить, проводить время (провёл)",
       "tr": "[спэнд → спэнт]",
-      "ex": "I spent the morning tidying the house."
+      "ex": "I spent the morning tidying the house.",
+      "pron": "спэнд → спэнт"
     },
     {
       "en": "have → had",
       "ru": "иметь (имел)",
       "tr": "[хэв → хэд]",
-      "ex": "He had breakfast at 8 o clock."
+      "ex": "He had breakfast at 8 o clock.",
+      "pron": "хэв → хэд"
     },
     {
       "en": "hear → heard",
       "ru": "слышать (слышал)",
       "tr": "[хиа → хёд]",
-      "ex": "I heard about that place."
+      "ex": "I heard about that place.",
+      "pron": "хиа → хёд"
     },
     {
       "en": "tell → told",
       "ru": "рассказывать (сказал)",
       "tr": "[тэл → тоулд]",
-      "ex": "A friend told me it is expensive."
+      "ex": "A friend told me it is expensive.",
+      "pron": "тэл → тоулд"
     },
     {
       "en": "say → said",
       "ru": "сказать (сказал)",
       "tr": "[сэй → сэд]",
-      "ex": "What did he say? He said yes."
+      "ex": "What did he say? He said yes.",
+      "pron": "сэй → сэд"
     },
     {
       "en": "pay → paid",
       "ru": "платить (заплатил)",
       "tr": "[пэй → пэйд]",
-      "ex": "My friends paid for dinner."
+      "ex": "My friends paid for dinner.",
+      "pron": "пэй → пэйд"
     },
     {
       "en": "cost → cost",
       "ru": "стоить (стоило)",
       "tr": "[кост → кост]",
-      "ex": "How much did it all cost?"
+      "ex": "How much did it all cost?",
+      "pron": "кост → кост"
     },
     {
       "en": "forget → forgot",
       "ru": "забывать (забыл)",
       "tr": "[фо-гэт → фо-гот]",
-      "ex": "Yesterday I forgot to send the report."
+      "ex": "Yesterday I forgot to send the report.",
+      "pron": "фо-гэт → фо-гот"
     },
     {
       "en": "can → could",
       "ru": "мочь (мог / couldn t — не мог)",
       "tr": "[кэн → куд]",
-      "ex": "I could not pay for the subscription."
+      "ex": "I could not pay for the subscription.",
+      "pron": "кэн → куд"
     }
   ],
   "l2": [

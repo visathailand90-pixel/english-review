@@ -1,0 +1,230 @@
+{
+  "id": "16",
+  "num": "16",
+  "title": "Complete Chaos — транспорт, поездки и Radio Travel News",
+  "date": "19.12",
+  "summary": "6 видов транспорта, рассказ о поездке (Минск–Витебск), аудирование Radio Travel News (Place / Problem / Cause / Solution) и главные ловушки в Past Simple / предлогах.",
+  "theory": [
+    {
+      "h": "1. Виды транспорта и ключевые чанки (Complete Chaos)",
+      "text": [
+        "**Зачем нужно:** быстро понимать объявления о поездках, аренде и пробках и называть транспорт без путаницы.",
+        "**Схема:** `travel by + транспорт` (без артикля: `by train`, `by bus`), но **пешком** — `go on foot`."
+      ],
+      "table": [
+        ["Фраза / слово", "Значение и контекст"],
+        ["charge / a tip", "взять плату / чаевые (taxi)"],
+        ["coach / motorway", "междугородний автобус / автомагистраль"],
+        ["flight cancelled / on strike", "рейс отменён / на забастовке (plane)"],
+        ["hire a vehicle", "арендовать машину/фургон (car / van)"],
+        ["cycle / cycle lane", "ехать на велосипеде / велодорожка (bike)"],
+        ["rail service / public transport", "ж/д сообщение / общественный транспорт"]
+      ],
+      "ex": [
+        ["How much did he charge you? Eleven dollars plus a tip.", "Сколько он с тебя взял? 11 долларов плюс чаевые."],
+        ["Our flight was cancelled because workers are on strike.", "Наш рейс отменили, потому что сотрудники бастуют."],
+        ["Go on foot or use public transport.", "Идите пешком или пользуйтесь общественным транспортом."]
+      ],
+      "warn": [
+        "Неправильно: flight = самолёт → Правильно: flight — это рейс/полёт, а самолёт — plane."
+      ],
+      "practice": {
+        "q": "Как сказать «поехать пешком или на общественном транспорте»?",
+        "a": "Go on foot or use public transport."
+      }
+    },
+    {
+      "h": "2. Дорожные новости (Place → Problem → Cause → Solution)",
+      "text": [
+        "**Зачем нужно:** выхватывать главное из быстрой речи (аудионовостей, объявлений на вокзале и в аэропорту).",
+        "**Схема:** `cause` (причина) ≠ `case` (случай). `hear` (слышать, без предлога) ≠ `listen to` (слушать специально)."
+      ],
+      "table": [
+        ["Слово / чанк", "Перевод"],
+        ["depart (from)", "отправляться (из)"],
+        ["ring your airline", "позвонить в авиакомпанию"],
+        ["a lorry crashed", "грузовик попал в аварию"],
+        ["avoid the area", "объезжать этот район"],
+        ["repair work", "ремонтные работы"],
+        ["available / flood", "доступный / затопление (наводнение)"],
+        ["piece of information", "фрагмент информации"]
+      ],
+      "ex": [
+        ["A lorry crashed on the A12. Avoid the area if you can.", "Грузовик попал в аварию на A12. Объезжайте этот район, если можете."],
+        ["East Ham station is closed because of a flood.", "Станция Ист-Хэм закрыта из-за затопления."],
+        ["A special bus service is available instead.", "Вместо этого доступен специальный автобус."]
+      ],
+      "warn": [
+        "Неправильно: I didn't listen any good news → Правильно: I didn't hear any good news (слышать — hear, без to)."
+      ],
+      "practice": {
+        "q": "Переведи: «Я не слышал никаких хороших новостей».",
+        "a": "I didn't hear any good news."
+      }
+    },
+    {
+      "h": "3. Рассказ о поездке в прошлом (Минск → Витебск)",
+      "text": [
+        "**Зачем нужно:** связно рассказывать, когда отправился поезд, сколько занял путь и когда вы приехали.",
+        "**Схема:** **день недели** → `on Friday`; **точное время** → `at 6 a.m.`; **города** → без `the` (`to Vitebsk`, `in Polotsk`)."
+      ],
+      "table": [
+        ["Как сказать правильно", "Почему именно так"],
+        ["The train departed from Minsk at 7 p.m.", "depart from + место; время — с at"],
+        ["The journey took 10 hours.", "заняло времени = took (от take), без was"],
+        ["We were on the way all night.", "состояние (нет действия) → we were"],
+        ["The train stopped in Polotsk.", "короткое событие в прошлом → stopped"],
+        ["We arrived in Vitebsk at 6 a.m.", "города без артикля the; время — at"]
+      ],
+      "ex": [
+        ["The journey took 10 hours and we were on the way all night.", "Поездка заняла 10 часов, и мы были в пути всю ночь."],
+        ["We arrived in Vitebsk on Friday at 6 a.m.", "Мы приехали в Витебск в пятницу в 6 утра."]
+      ],
+      "warn": [
+        "Неправильно: to the Vitebsk / in Friday / in 6 a.m. → Правильно: to Vitebsk / on Friday / at 6 a.m."
+      ],
+      "practice": {
+        "q": "Скажи: «Поездка заняла 10 часов».",
+        "a": "The journey took 10 hours."
+      }
+    },
+    {
+      "h": "4. Главные ловушки урока (Неправильно → Правильно)",
+      "text": [
+        "**Зачем нужно:** закрыть повторяющиеся ошибки из твоей живой речи на уроке 19.12.",
+        "**Золотое правило:** если есть действие в прошлом — ставим просто V2 (без лишнего `was`). После `didn't` и после `to` — всегда V1!"
+      ],
+      "table": [
+        ["Неправильно", "Правильно"],
+        ["The way was took 10 hours.", "The journey took 10 hours."],
+        ["We was on the way.", "We were on the way."],
+        ["We came to the Vitebsk in 6 a.m.", "We arrived in Vitebsk at 6 a.m."],
+        ["It was in Friday.", "It was on Friday."],
+        ["We need to went.", "We need to go."],
+        ["I didn't listen good news.", "I didn't hear any good news."],
+        ["The train was stopping in Polotsk.", "The train stopped in Polotsk."],
+        ["I didn't can pay.", "I couldn't pay."]
+      ],
+      "ex": [
+        ["We need to go on Saturday.", "Нам нужно поехать в субботу."],
+        ["I couldn't buy a subscription.", "Я не смог купить подписку."]
+      ],
+      "warn": [
+        "После to и didn't никогда не ставим прошедшее время: need to go (НЕ need to went), didn't hear (НЕ didn't heard)."
+      ],
+      "practice": {
+        "q": "Исправь ошибку: We need to went to the Vitebsk in Friday.",
+        "a": "We need to go to Vitebsk on Friday."
+      }
+    }
+  ],
+  "vocab": [
+    {"en": "depart from", "ru": "отправляться из", "pron": "ди-па́т фром", "ex": "The train departed from Minsk at 7 p.m."},
+    {"en": "it took 10 hours", "ru": "это заняло 10 часов", "pron": "ит тук тэн а́у-эз", "ex": "The journey took 10 hours."},
+    {"en": "cause", "ru": "причина (не case — случай)", "pron": "коз", "ex": "What was the cause of the delay?"},
+    {"en": "solution / advice", "ru": "решение / совет", "pron": "сэ-лу́-шэн / эд-ва́йс", "ex": "A special bus is a good solution."},
+    {"en": "ring your airline", "ru": "позвонить в авиакомпанию", "pron": "рин ё э́а-лайн", "ex": "Passengers should ring their airline."},
+    {"en": "a lorry crashed", "ru": "грузовик попал в аварию", "pron": "э ло́-ри крэшт", "ex": "A lorry crashed on the A12 this morning."},
+    {"en": "avoid the area", "ru": "объезжать этот район", "pron": "э-во́йд зи э́а-ри-э", "ex": "Avoid the area if you can."},
+    {"en": "repair work", "ru": "ремонтные работы", "pron": "ри-пэ́а уёк", "ex": "The motorway is closed for repair work."},
+    {"en": "available", "ru": "доступный, в наличии", "pron": "э-вэ́й-лэ-бл", "ex": "A special bus service is available instead."},
+    {"en": "flood", "ru": "затопление, наводнение", "pron": "флад", "ex": "East Ham station is closed because of a flood."},
+    {"en": "go on foot", "ru": "идти пешком", "pron": "гоу он фут", "ex": "Go on foot or use public transport."},
+    {"en": "public transport", "ru": "общественный транспорт", "pron": "па́б-лик трэ́н-спот", "ex": "Use public transport to get to Wembley."},
+    {"en": "piece of information", "ru": "фрагмент информации", "pron": "пис ов ин-фэ-мэ́й-шэн", "ex": "I understood one piece of information."},
+    {"en": "hear vs listen to", "ru": "слышать vs слушать", "pron": "хиа / ли́-сэн ту", "ex": "I didn't hear any good news."},
+    {"en": "on strike", "ru": "на забастовке", "pron": "он страйк", "ex": "Air traffic controllers are on strike."},
+    {"en": "hire a vehicle", "ru": "арендовать транспорт", "pron": "ха́й-э э ви́-и-кл", "ex": "We can hire a vehicle at the airport."},
+    {"en": "cycle lane", "ru": "велодорожка", "pron": "са́й-кл лэйн", "ex": "There is a good cycle lane from my house."},
+    {"en": "stuck in a traffic jam", "ru": "застрять в пробке", "pron": "стак ин э трэ́-фик джэм", "ex": "I was stuck in a traffic jam for an hour."}
+  ],
+  "l2": [
+    {"q": "The journey ___ 10 hours.", "o": ["was took", "took", "take"], "a": 1, "why": "took — глагол действия в Past Simple, лишний was не нужен.", "hint": "Поездка заняла 10 часов."},
+    {"q": "We ___ on the way all night.", "o": ["was", "were", "did"], "a": 1, "why": "С местоимением we используем were (множественное число).", "hint": "Мы были в пути всю ночь."},
+    {"q": "We arrived in Vitebsk ___ Friday ___ 6 a.m.", "o": ["in / in", "on / at", "at / on"], "a": 1, "why": "Дни недели — on Friday, точное время — at 6 a.m.", "hint": "Предлоги времени."},
+    {"q": "We need ___ to Vitebsk on Saturday.", "o": ["to went", "to go", "going"], "a": 1, "why": "После to всегда первая форма глагола (V1): need to go.", "hint": "Нам нужно поехать."},
+    {"q": "I didn't ___ any good news on the radio.", "o": ["listen", "hear", "heard"], "a": 1, "why": "Слышать — hear (без to), после didn't ставим V1.", "hint": "Я не слышал хороших новостей."},
+    {"q": "A lorry ___ on the A12 this morning.", "o": ["crashed", "was crashed", "crash"], "a": 0, "why": "Событие в прошлом: crashed.", "hint": "Грузовик попал в аварию."},
+    {"q": "The road is closed. ___ the area if you can.", "o": ["Avoid", "Ring", "Depart"], "a": 0, "why": "avoid the area — объезжать / избегать этот район.", "hint": "Совет водителям."},
+    {"q": "There is no parking, so go ___ or use public transport.", "o": ["by foot", "on foot", "in foot"], "a": 1, "why": "Устойчивое выражение: go on foot (пешком).", "hint": "Идти пешком."},
+    {"q": "East Ham station is closed because of a ___.", "o": ["flood", "tip", "lorry"], "a": 0, "why": "flood — затопление / наводнение после сильного дождя.", "hint": "Причина закрытия станции."},
+    {"q": "What was the ___ of the delay?", "o": ["case", "cause", "advice"], "a": 1, "why": "cause — причина; case — случай.", "hint": "Причина задержки."}
+  ],
+  "l3": [
+    {"q": "The train ___ (depart) from Minsk at 7 p.m.", "a": ["departed"], "hint": "Правильный глагол + ed.", "why": "depart → departed."},
+    {"q": "The journey ___ (take) 10 hours.", "a": ["took"], "hint": "Неправильный глагол take (V2).", "why": "take → took."},
+    {"q": "We ___ (be) on the way all night.", "a": ["were"], "hint": "to be в прошлом для we.", "why": "we were."},
+    {"q": "The train ___ (stop) in Polotsk for two hours.", "a": ["stopped"], "hint": "Удвоение согласной p.", "why": "stop → stopped."},
+    {"q": "I didn't ___ (hear) any good news.", "a": ["hear"], "hint": "После didn't — V1.", "why": "didn't hear."},
+    {"q": "A special bus service is ___ instead.", "a": ["available"], "hint": "Слово «доступен» из Radio Travel News.", "why": "available — доступный."},
+    {"q": "The M4 motorway is closed for ___ work.", "a": ["repair"], "hint": "Ремонтные работы.", "why": "repair work."},
+    {"q": "You should ___ your airline or check their website.", "a": ["ring"], "hint": "Позвонить (брит.) из новостей.", "why": "ring your airline."}
+  ],
+  "l4": [
+    {"en": "The journey took 10 hours.", "ru": "Поездка заняла 10 часов.", "why": "took без лишнего was."},
+    {"en": "We arrived in Vitebsk at 6 am.", "ru": "Мы приехали в Витебск в 6 утра.", "why": "Город без the, время с at."},
+    {"en": "I didn't hear any good news.", "ru": "Я не слышал никаких хороших новостей.", "why": "didn't + V1 hear."},
+    {"en": "Avoid the area if you can.", "ru": "Объезжайте этот район, если можете.", "why": "Совет из Radio Travel News."},
+    {"en": "Go on foot or use public transport.", "ru": "Идите пешком или пользуйтесь общественным транспортом.", "why": "on foot + public transport."},
+    {"en": "The train stopped in Polotsk.", "ru": "Поезд остановился в Полоцке.", "why": "Простое событие в прошлом: stopped."}
+  ],
+  "l5": [
+    {"ru": "Поездка заняла 10 часов.", "a": ["The journey took 10 hours.", "The journey took ten hours."], "why": "The journey took 10 hours (без was)."},
+    {"ru": "Мы были в пути всю ночь.", "a": ["We were on the way all night."], "why": "We were on the way."},
+    {"ru": "Мы приехали в Витебск в пятницу.", "a": ["We arrived in Vitebsk on Friday.", "We came to Vitebsk on Friday."], "why": "Город без the, день недели — on Friday."},
+    {"ru": "Я не слышал никаких хороших новостей.", "a": ["I didn't hear any good news.", "I did not hear any good news."], "why": "hear (не listen), после didn't — V1."},
+    {"ru": "Идите пешком или пользуйтесь общественным транспортом.", "a": ["Go on foot or use public transport."], "why": "go on foot + use public transport."}
+  ],
+  "l6": [
+    {"q": "Tell the story of your overnight train journey (Minsk → Vitebsk).", "ru": "Расскажи историю поездки на ночном поезде (Минск → Витебск).", "start": "Last year I travelled to Vitebsk by train…", "model": "Last year I travelled to Vitebsk by train. It departed from Minsk at 7 p.m. The journey took 10 hours, and the train stopped in Polotsk. We arrived in Vitebsk at 6 a.m."},
+    {"q": "Give travel news about a closed road and advice for drivers.", "ru": "Сообщи новость о закрытой дороге и дай совет водителям.", "start": "A lorry crashed on…", "model": "A lorry crashed this morning and lanes in both directions are closed. Avoid the area if you can."},
+    {"q": "Tell your teacher the TWO good news items from Radio Travel News (Homework 19.12).", "ru": "Расскажи преподавателю 2 хорошие новости из аудио Radio Travel News (ДЗ от 19.12).", "start": "There are two pieces of good news…", "model": "First, the rail service between London and Birmingham is running normally again after they removed a cow from the line. Second, the traffic lights on Seven Sisters Road are working again at the crossroads with the A105."}
+  ],
+  "fix": [
+    {"wrong": "The way was took 10 hours.", "ru": "Поездка заняла 10 часов.", "a": ["The journey took 10 hours."], "why": "Лишний was перед глаголом действия; поездка — journey."},
+    {"wrong": "We was on the way all night.", "ru": "Мы были в пути всю ночь.", "a": ["We were on the way all night."], "why": "С местоимением we ставим were."},
+    {"wrong": "We came to the Vitebsk in 6 a.m.", "ru": "Мы приехали в Витебск в 6 утра.", "a": ["We arrived in Vitebsk at 6 a.m.", "We came to Vitebsk at 6 a.m."], "why": "Города без the; точное время — с предлогом at."},
+    {"wrong": "It was in Friday.", "ru": "Это было в пятницу.", "a": ["It was on Friday."], "why": "С днями недели всегда предлог on: on Friday."},
+    {"wrong": "We need to went to Vitebsk.", "ru": "Нам нужно поехать в Витебск.", "a": ["We need to go to Vitebsk."], "why": "После to всегда первая форма глагола (V1): to go."},
+    {"wrong": "I didn't listen good news.", "ru": "Я не слышал хороших новостей.", "a": ["I didn't hear any good news."], "why": "Слышать — hear (без to); в отрицании обычно any."}
+  ],
+  "homework": [
+    {"en": "rail service is running normally", "ru": "ж/д сообщение снова работает нормально", "pr": "рэйл сё-вис из ра́-нин но́-мэ-ли", "rule": "Хорошая новость №1 из Radio Travel News (Лондон–Бирмингем): убрали корову с путей (removed a cow from the line).", "ex": "The rail service between London and Birmingham is running normally now.", "exru": "Железнодорожное сообщение между Лондоном и Бирмингемом сейчас работает нормально."},
+    {"en": "traffic lights are working again", "ru": "светофор снова работает", "pr": "трэ́-фик лайтс а уё-кин э-гэ́н", "rule": "Хорошая новость №2 из Radio Travel News (Seven Sisters Road / перекрёсток с A105).", "ex": "The traffic lights are working again at the crossroads with the A105.", "exru": "Светофор на перекрёстке с трассой A105 снова работает."},
+    {"en": "avoid the area", "ru": "объезжать этот район", "pr": "э-во́йд зи э́а-ри-э", "rule": "Совет водителям после аварии грузовика (a lorry crashed).", "ex": "Avoid the area if you can.", "exru": "Объезжайте этот район, если можете."},
+    {"en": "go on foot or use public transport", "ru": "идти пешком или на общественном транспорте", "pr": "гоу он фут о юз па́б-лик трэ́н-спот", "rule": "Совет для концерта на Wembley (no parking).", "ex": "Go on foot or use public transport.", "exru": "Идите пешком или пользуйтесь общественным транспортом."}
+  ],
+  "homeworkInstructions": "Домашка от 19.12: 1) Найти и пересказать 2 хорошие новости из аудио Radio Travel News (поезд Лондон–Бирмингем и светофор на Seven Sisters Road); 2) Закрепить чанки Complete Chaos и ошибки урока.",
+  "homeworkPractice": {
+    "h1": [
+      {"q": "avoid the area", "o": ["объезжать этот район", "отправляться из", "ремонтные работы"], "a": 0, "why": "avoid — избегать / объезжать."},
+      {"q": "a lorry crashed", "o": ["грузовик попал в аварию", "затопление", "позвонить в авиакомпанию"], "a": 0, "why": "lorry — грузовик, crashed — попал в аварию."},
+      {"q": "repair work", "o": ["ремонтные работы", "общественный транспорт", "фрагмент информации"], "a": 0, "why": "repair work — ремонтные работы."},
+      {"q": "go on foot", "o": ["идти пешком", "ехать на велосипеде", "застрять в пробке"], "a": 0, "why": "go on foot — идти пешком."}
+    ],
+    "h2": [
+      {"q": "The rail service between London and Birmingham is running normally after they removed a ___ from the line.", "o": ["cow", "lorry", "bus"], "a": 0, "why": "Хорошая новость №1 из аудио: с путей убрали корову (a cow).", "hint": "Good news #1"},
+      {"q": "The ___ are working again on Seven Sisters Road.", "o": ["traffic lights", "airlines", "cycle lanes"], "a": 0, "why": "Хорошая новость №2 из аудио: снова заработал светофор.", "hint": "Good news #2"},
+      {"q": "We arrived in Vitebsk ___ Friday.", "o": ["in", "on", "at"], "a": 1, "why": "День недели всегда с on: on Friday.", "hint": "Предлог дня недели."},
+      {"q": "I didn't ___ any good news.", "o": ["listen", "hear", "heard"], "a": 1, "why": "hear (слышать) в первой форме после didn't.", "hint": "hear vs listen."}
+    ],
+    "h3": [
+      {"q": "The journey ___ (take) 10 hours.", "a": ["took"], "hint": "V2 от take.", "why": "took (без was)."},
+      {"q": "We ___ (be) on the way all night.", "a": ["were"], "hint": "we + were.", "why": "we were."},
+      {"q": "East Ham station is closed because of a ___.", "a": ["flood"], "hint": "Затопление.", "why": "flood."},
+      {"q": "A special bus service is ___ instead.", "a": ["available"], "hint": "Доступен.", "why": "available."}
+    ],
+    "h4": [
+      {"en": "The journey took 10 hours.", "ru": "Поездка заняла 10 часов.", "why": "Без лишнего was."},
+      {"en": "We arrived in Vitebsk at 6 am.", "ru": "Мы приехали в Витебск в 6 утра.", "why": "Город без the, время — at."},
+      {"en": "I didn't hear any good news.", "ru": "Я не слышал никаких хороших новостей.", "why": "didn't + V1 hear."},
+      {"en": "Go on foot or use public transport.", "ru": "Идите пешком или пользуйтесь общественным транспортом.", "why": "go on foot + public transport."}
+    ],
+    "h5": [
+      {"ru": "Поездка заняла 10 часов.", "a": ["The journey took 10 hours.", "The journey took ten hours."], "why": "The journey took 10 hours."},
+      {"ru": "Мы были в пути всю ночь.", "a": ["We were on the way all night."], "why": "We were on the way."},
+      {"ru": "Объезжайте этот район, если можете.", "a": ["Avoid the area if you can."], "why": "Avoid the area if you can."},
+      {"ru": "Я не слышал никаких хороших новостей.", "a": ["I didn't hear any good news.", "I did not hear any good news."], "why": "didn't + V1 hear."}
+    ]
+  }
+}

@@ -30857,5 +30857,455 @@
       "ru": "Короткое слово на p — удваиваем.",
       "source": "Урок 15 — -ed / -ied"
     }
+  },
+  "16/l3:0": {
+    "accept": [
+      "departed"
+    ],
+    "bad": [],
+    "why": "depart → departed.",
+    "example": {
+      "en": "The train departed (depart) from Minsk at 7 p.m.",
+      "ru": "Правильный глагол + ed.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:1": {
+    "accept": [
+      "took"
+    ],
+    "bad": [],
+    "why": "take → took.",
+    "example": {
+      "en": "The journey took (take) 10 hours.",
+      "ru": "Неправильный глагол take (V2).",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:2": {
+    "accept": [
+      "were"
+    ],
+    "bad": [],
+    "why": "we were.",
+    "example": {
+      "en": "We were (be) on the way all night.",
+      "ru": "to be в прошлом для we.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:3": {
+    "accept": [
+      "stopped"
+    ],
+    "bad": [],
+    "why": "stop → stopped.",
+    "example": {
+      "en": "The train stopped (stop) in Polotsk for two hours.",
+      "ru": "Удвоение согласной p.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:4": {
+    "accept": [
+      "hear"
+    ],
+    "bad": [],
+    "why": "didn't hear.",
+    "example": {
+      "en": "I didn't hear (hear) any good news.",
+      "ru": "После didn't — V1.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:5": {
+    "accept": [
+      "available"
+    ],
+    "bad": [],
+    "why": "available — доступный.",
+    "example": {
+      "en": "A special bus service is available instead.",
+      "ru": "Слово «доступен» из Radio Travel News.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:6": {
+    "accept": [
+      "repair"
+    ],
+    "bad": [],
+    "why": "repair work.",
+    "example": {
+      "en": "The M4 motorway is closed for repair work.",
+      "ru": "Ремонтные работы.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l3:7": {
+    "accept": [
+      "ring"
+    ],
+    "bad": [],
+    "why": "ring your airline.",
+    "example": {
+      "en": "You should ring your airline or check their website.",
+      "ru": "Позвонить (брит.) из новостей.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l4:0": {
+    "accept": [
+      "The journey took 10 hours."
+    ],
+    "bad": [],
+    "why": "took без лишнего was.",
+    "example": {
+      "en": "The journey took 10 hours.",
+      "ru": "Поездка заняла 10 часов.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l4:1": {
+    "accept": [
+      "We arrived in Vitebsk at 6 am."
+    ],
+    "bad": [],
+    "why": "Город без the, время с at.",
+    "example": {
+      "en": "We arrived in Vitebsk at 6 am.",
+      "ru": "Мы приехали в Витебск в 6 утра.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l4:2": {
+    "accept": [
+      "I didn't hear any good news."
+    ],
+    "bad": [],
+    "why": "didn't + V1 hear.",
+    "example": {
+      "en": "I didn't hear any good news.",
+      "ru": "Я не слышал никаких хороших новостей.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l4:3": {
+    "accept": [
+      "Avoid the area if you can."
+    ],
+    "bad": [],
+    "why": "Совет из Radio Travel News.",
+    "example": {
+      "en": "Avoid the area if you can.",
+      "ru": "Объезжайте этот район, если можете.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l4:4": {
+    "accept": [
+      "Go on foot or use public transport."
+    ],
+    "bad": [],
+    "why": "on foot + public transport.",
+    "example": {
+      "en": "Go on foot or use public transport.",
+      "ru": "Идите пешком или пользуйтесь общественным транспортом.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l4:5": {
+    "accept": [
+      "The train stopped in Polotsk."
+    ],
+    "bad": [],
+    "why": "Простое событие в прошлом: stopped.",
+    "example": {
+      "en": "The train stopped in Polotsk.",
+      "ru": "Поезд остановился в Полоцке.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l5:0": {
+    "accept": [
+      "The journey took 10 hours.",
+      "The journey took ten hours."
+    ],
+    "bad": [],
+    "why": "The journey took 10 hours (без was).",
+    "example": {
+      "en": "The journey took 10 hours.",
+      "ru": "Поездка заняла 10 часов.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l5:1": {
+    "accept": [
+      "We were on the way all night."
+    ],
+    "bad": [],
+    "why": "We were on the way.",
+    "example": {
+      "en": "We were on the way all night.",
+      "ru": "Мы были в пути всю ночь.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l5:2": {
+    "accept": [
+      "We arrived in Vitebsk on Friday.",
+      "We came to Vitebsk on Friday."
+    ],
+    "bad": [],
+    "why": "Город без the, день недели — on Friday.",
+    "example": {
+      "en": "We arrived in Vitebsk on Friday.",
+      "ru": "Мы приехали в Витебск в пятницу.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l5:3": {
+    "accept": [
+      "I didn't hear any good news.",
+      "I did not hear any good news."
+    ],
+    "bad": [],
+    "why": "hear (не listen), после didn't — V1.",
+    "example": {
+      "en": "I didn't hear any good news.",
+      "ru": "Я не слышал никаких хороших новостей.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/l5:4": {
+    "accept": [
+      "Go on foot or use public transport."
+    ],
+    "bad": [],
+    "why": "go on foot + use public transport.",
+    "example": {
+      "en": "Go on foot or use public transport.",
+      "ru": "Идите пешком или пользуйтесь общественным транспортом.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/fix:0": {
+    "accept": [
+      "The journey took 10 hours."
+    ],
+    "bad": [],
+    "why": "Лишний was перед глаголом действия; поездка — journey.",
+    "example": {
+      "en": "The journey took 10 hours.",
+      "ru": "Поездка заняла 10 часов.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/fix:1": {
+    "accept": [
+      "We were on the way all night."
+    ],
+    "bad": [],
+    "why": "С местоимением we ставим were.",
+    "example": {
+      "en": "We were on the way all night.",
+      "ru": "Мы были в пути всю ночь.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/fix:2": {
+    "accept": [
+      "We arrived in Vitebsk at 6 a.m.",
+      "We came to Vitebsk at 6 a.m."
+    ],
+    "bad": [],
+    "why": "Города без the; точное время — с предлогом at.",
+    "example": {
+      "en": "We arrived in Vitebsk at 6 a.m.",
+      "ru": "Мы приехали в Витебск в 6 утра.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/fix:3": {
+    "accept": [
+      "It was on Friday."
+    ],
+    "bad": [],
+    "why": "С днями недели всегда предлог on: on Friday.",
+    "example": {
+      "en": "It was on Friday.",
+      "ru": "Это было в пятницу.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/fix:4": {
+    "accept": [
+      "We need to go to Vitebsk."
+    ],
+    "bad": [],
+    "why": "После to всегда первая форма глагола (V1): to go.",
+    "example": {
+      "en": "We need to go to Vitebsk.",
+      "ru": "Нам нужно поехать в Витебск.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/fix:5": {
+    "accept": [
+      "I didn't hear any good news."
+    ],
+    "bad": [],
+    "why": "Слышать — hear (без to); в отрицании обычно any.",
+    "example": {
+      "en": "I didn't hear any good news.",
+      "ru": "Я не слышал хороших новостей.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h3:0": {
+    "accept": [
+      "took"
+    ],
+    "bad": [],
+    "why": "took (без was).",
+    "example": {
+      "en": "The journey took (take) 10 hours.",
+      "ru": "V2 от take.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h3:1": {
+    "accept": [
+      "were"
+    ],
+    "bad": [],
+    "why": "we were.",
+    "example": {
+      "en": "We were (be) on the way all night.",
+      "ru": "we + were.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h3:2": {
+    "accept": [
+      "flood"
+    ],
+    "bad": [],
+    "why": "flood.",
+    "example": {
+      "en": "East Ham station is closed because of a flood.",
+      "ru": "Затопление.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h3:3": {
+    "accept": [
+      "available"
+    ],
+    "bad": [],
+    "why": "available.",
+    "example": {
+      "en": "A special bus service is available instead.",
+      "ru": "Доступен.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h4:0": {
+    "accept": [
+      "The journey took 10 hours."
+    ],
+    "bad": [],
+    "why": "Без лишнего was.",
+    "example": {
+      "en": "The journey took 10 hours.",
+      "ru": "Поездка заняла 10 часов.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h4:1": {
+    "accept": [
+      "We arrived in Vitebsk at 6 am."
+    ],
+    "bad": [],
+    "why": "Город без the, время — at.",
+    "example": {
+      "en": "We arrived in Vitebsk at 6 am.",
+      "ru": "Мы приехали в Витебск в 6 утра.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h4:2": {
+    "accept": [
+      "I didn't hear any good news."
+    ],
+    "bad": [],
+    "why": "didn't + V1 hear.",
+    "example": {
+      "en": "I didn't hear any good news.",
+      "ru": "Я не слышал никаких хороших новостей.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h4:3": {
+    "accept": [
+      "Go on foot or use public transport."
+    ],
+    "bad": [],
+    "why": "go on foot + public transport.",
+    "example": {
+      "en": "Go on foot or use public transport.",
+      "ru": "Идите пешком или пользуйтесь общественным транспортом.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h5:0": {
+    "accept": [
+      "The journey took 10 hours.",
+      "The journey took ten hours."
+    ],
+    "bad": [],
+    "why": "The journey took 10 hours.",
+    "example": {
+      "en": "The journey took 10 hours.",
+      "ru": "Поездка заняла 10 часов.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h5:1": {
+    "accept": [
+      "We were on the way all night."
+    ],
+    "bad": [],
+    "why": "We were on the way.",
+    "example": {
+      "en": "We were on the way all night.",
+      "ru": "Мы были в пути всю ночь.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h5:2": {
+    "accept": [
+      "Avoid the area if you can."
+    ],
+    "bad": [],
+    "why": "Avoid the area if you can.",
+    "example": {
+      "en": "Avoid the area if you can.",
+      "ru": "Объезжайте этот район, если можете.",
+      "source": "Урок 16 — Complete Chaos"
+    }
+  },
+  "16/h5:3": {
+    "accept": [
+      "I didn't hear any good news.",
+      "I did not hear any good news."
+    ],
+    "bad": [],
+    "why": "didn't + V1 hear.",
+    "example": {
+      "en": "I didn't hear any good news.",
+      "ru": "Я не слышал никаких хороших новостей.",
+      "source": "Урок 16 — Complete Chaos"
+    }
   }
 }

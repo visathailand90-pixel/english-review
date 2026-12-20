@@ -133,8 +133,8 @@ button:focus-visible,.chip:focus-visible{outline:2.5px solid var(--tape);outline
     <h1 id="ttl">Одежда</h1>
     <span class="pack" id="pk">пачка 1</span>
   </header>
-  <div style="margin-bottom:8px">
-    <select id="packSelect" aria-label="Выбор пачки слов" style="width:100%;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.95rem"></select>
+  <div style="margin-bottom:8px;max-width:100%;overflow:hidden">
+    <select id="packSelect" aria-label="Выбор пачки слов" style="width:100%;max-width:100%;box-sizing:border-box;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.95rem;text-overflow:ellipsis"></select>
   </div>
   <nav class="chips" id="packs" aria-label="Пачка слов"></nav>
   <nav class="chips" id="chips" aria-label="Режим"></nav>
@@ -267,6 +267,30 @@ const store = {
   get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 };
+// One-time safe migration of legacy pack progress into merged thematic packs.
+(function migrateLegacyPacks(){
+  const lmap = window.ENGLISH_WORD_BANK && window.ENGLISH_WORD_BANK.legacyMap;
+  if(!lmap || store.get("words:migrated-v2",false)) return;
+  for(const [oldId, newId] of Object.entries(lmap)){
+    const oldBest = store.get(oldId+":best", null);
+    if(oldBest && typeof oldBest==="object"){
+      const cur = store.get(newId+":best", {});
+      for(const [k,v] of Object.entries(oldBest)){
+        if(typeof v==="number") cur[k] = Math.max(cur[k]||0, v);
+      }
+      store.set(newId+":best", cur);
+    }
+    const oldLearn = store.get(oldId+":learning", null);
+    if(oldLearn && typeof oldLearn==="object"){
+      const curL = store.get(newId+":learning", {});
+      store.set(newId+":learning", {...oldLearn, ...curL});
+    }
+  }
+  const curIdx = PACKS.findIndex(p=>p.current);
+  const savedPack = store.get("pack", null);
+  if(savedPack===null || savedPack>=PACKS.length) store.set("pack", curIdx>=0?curIdx:0);
+  store.set("words:migrated-v2", true);
+})();
 let best = store.get(P.id+":best",{});
 let autoSay = store.get("clothes1:autosay",true);
 let hiddenWords = store.get("words:hidden",[]);
@@ -275,12 +299,16 @@ function activeWords(pack){
   return list.length ? list : pack.words;
 }
 function setPack(i){
-  saveRound(); P=PACKS[i]; W=activeWords(P); best=store.get(P.id+":best",{});
+  saveRound(); const idx = (i>=0 && i<PACKS.length) ? i : Math.max(0, PACKS.findIndex(p=>p.current));
+  P=PACKS[idx]; W=activeWords(P); best=store.get(P.id+":best",{});
   mode="cards"; cardOrder=W.map((x,k)=>k); cardI=0; flipped=false; cardShuffled=false; Q=store.get(P.id+":draft",null); if(Q)mode=Q.mode;
-  store.set('words:activeMode',mode);store.set("pack",i); render();
+  store.set('words:activeMode',mode);store.set("pack",idx);
+  store.set("words:last-stop",{packId:P.id,title:P.title,at:new Date().toLocaleDateString('ru-RU')});
+  render();
 }
 function renderPacks(){
   const sel=document.getElementById("packSelect");
+  const last=store.get("words:last-stop",null);
   if(sel){
     sel.innerHTML = PACKS.map((p,i)=>`<option value="${i}" ${p===P?"selected":""}>Пачка ${p.n} · ${p.title}</option>`).join("");
   }
@@ -288,7 +316,8 @@ function renderPacks(){
     `<button class="chip" type="button" data-pack="${i}" aria-pressed="${p===P}">Пачка ${p.n} · ${p.title}</button>`).join("");
   document.getElementById("ttl").textContent=P.title;
   const reps=W.filter(w=>w.rep).length;
-  document.getElementById("pk").textContent=`пачка ${P.n} · ${W.length-reps} новых${reps?` + ${reps} повтор`:""}`;
+  const stopHint = last && last.packId===P.id ? " · вы здесь" : "";
+  document.getElementById("pk").textContent=`пачка ${P.n} · ${W.length} слов${reps?` (${reps} повтор)`:""}${stopHint}`;
 }
 document.getElementById("packSelect").addEventListener("change",e=>setPack(+e.target.value));
 document.getElementById("packs").addEventListener("click",e=>{

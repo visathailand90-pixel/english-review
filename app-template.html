@@ -55,7 +55,7 @@ button,input,textarea,select{max-width:100%;min-width:0}button{white-space:norma
 <div class="topline"><div class="brand">English Review <small>Outcomes Pre-Intermediate · <span id="brand-lesson">Урок 3</span></small></div>
 <div class="topactions"><button class="tiny" id="slow-btn" type="button">Озвучка 1×</button><select class="tiny" id="page-size" aria-label="Вопросов на экране"><option value="1">1 вопрос</option><option value="2">2 вопроса</option><option value="3">3 вопроса</option><option value="4">4 вопроса</option><option value="5">5 вопросов</option></select><button class="tiny" id="export-head" type="button">Экспорт</button></div></div>
 <label class="lesson-picker" for="lesson-select"><span>Урок</span><select id="lesson-select" aria-label="Выбери урок"></select></label>
-<a class="btn" href="#homework15" id="homework-link">Домашняя работа — урок 15 →</a><nav class="strip viewbar" id="view-nav" aria-label="Разделы и уровни"></nav>
+<a class="btn" href="#homework16" id="homework-link">Домашняя работа — урок 16 →</a><nav class="strip viewbar" id="view-nav" aria-label="Основные разделы"></nav><nav class="strip viewbar" id="practice-nav" aria-label="Режимы практики" hidden style="margin-top:6px"></nav>
 </header>
 <main><div class="intro"><div><div class="hint" id="eyebrow">Урок 3</div><h1 id="title">Работа из дома</h1></div><span class="tag">A2 → B1</span></div>
 <div class="storage-alert" id="storage-alert" hidden>Локальное хранилище сейчас недоступно: результаты сохранятся только до закрытия страницы. Открой сайт по HTTPS в обычном Safari.</div>
@@ -69,12 +69,12 @@ button,input,textarea,select{max-width:100%;min-width:0}button{white-space:norma
 const lessons=window.ENGLISH_LESSONS;
 const records=lessons.index;
 const KEY='english-review:v4';
-const LABELS={theory:'Теория',l1:'1 · Узнаю',l2:'2 · Выбираю',l3:'3 · Вставляю',l4:'4 · Собираю',l5:'5 · Перевожу',homework14:'Домашняя работа — урок 14',homework:'ДЗ 13 · предыдущая',h1:'ДЗ · Узнаю',h2:'ДЗ · Выбираю',h3:'ДЗ · Пропуски',h4:'ДЗ · Собираю',h5:'ДЗ · Перевожу',conversation:'Разговорные карточки',focus:'Точечная практика',weak:'Слабые темы',fix:'Мои ошибки',mist:'Повторить ошибки',history:'История'};
+const LABELS={theory:'Конспект',words:'Слова',l1:'1 · Узнаю',l2:'2 · Выбираю',l3:'3 · Вставляю',l4:'4 · Собираю',l5:'5 · Перевожу',homework14:'ДЗ 14',homework:'ДЗ 13',h1:'ДЗ · Узнаю',h2:'ДЗ · Выбираю',h3:'ДЗ · Пропуски',h4:'ДЗ · Собираю',h5:'ДЗ · Перевожу',conversation:'Разговор',focus:'Точечная практика',weak:'Слабые темы',fix:'Мои ошибки',mist:'Ошибки',history:'История'};
 const EXERCISE=['l1','l2','l3','l4','l5','focus','weak','fix','mist','h1','h2','h3','h4','h5'];
 const LEVELSIZE={l1:10,l2:10,l3:10,l4:8,l5:8,l6:4,fix:8,mist:10};
 const el=id=>document.getElementById(id);
 const escapeHTML=x=>String(x??'').replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]));
-const markdown=x=>escapeHTML(x).replace(/\*\*(.*?)\*\*/g,'<b>$1</b>');
+const markdown=x=>escapeHTML(x).replace(/\*\*(.*?)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code style="background:rgba(127,127,127,.14);padding:1px 5px;border-radius:5px;font-family:inherit;font-weight:600">$1</code>').replace(/(^|[^*])\*([^*]+)\*(?!\*)/g,'$1<em>$2</em>');
 const fmt=x=>new Date(x).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
 const dflt=()=>({version:4,lesson:'03',tab:'theory',progress:{},drafts:{},prefs:{pageSize:4,slow:false,l1Direction:'en',uiV5:true}});
 let storageOK=false;let state=dflt();let page=0;
@@ -210,7 +210,21 @@ function head(){const leftView=el('view-nav').scrollLeft;
   const lessonSelect=el('lesson-select');
   if(!lessonSelect.options.length)lessonSelect.innerHTML=records.map(r=>`<option value="${escapeHTML(r.id)}">${escapeHTML(r.num)} · ${escapeHTML(r.title)}</option>`).join('');
   lessonSelect.value=state.lesson;
- el('view-nav').innerHTML=Object.entries(LABELS).filter(([k])=>(k!=='focus'||lesson().practiceStart!==undefined)&&(k!=='conversation'||['12','14'].includes(lesson().id))&&!/^h[1-5]$/.test(k)).map(([k,t])=>`<button type="button" data-tab="${k}" class="${state.tab===k?'selected':''}" aria-selected="${state.tab===k}">${escapeHTML(t)}${k==='mist'&&Object.keys(prog().mistakes).length?' <span class="flag">'+Object.keys(prog().mistakes).length+'</span>':''}</button>`).join('');el('view-nav').scrollLeft=leftView;
+  const isPractice=!['theory','words'].includes(state.tab);
+  const mistCount=Object.keys(prog().mistakes).length;
+  el('view-nav').innerHTML=[
+    ['theory','Конспект',state.tab==='theory'],
+    ['words','Слова',state.tab==='words'],
+    ['l1','Практика',isPractice]
+  ].map(([k,t,sel])=>`<button type="button" data-tab="${k}" class="${sel?'selected':''}" aria-selected="${sel}">${t}${k==='l1'&&mistCount?' <span class="flag">'+mistCount+'</span>':''}</button>`).join('');
+  const pnav=el('practice-nav');
+  if(pnav){
+    pnav.hidden=!isPractice;
+    if(isPractice){
+      const subTabs=['l1','l2','l3','l4','l5','fix','mist',...(lesson().l6&&lesson().l6.length?['conversation']:[]),...(lesson().homeworkPractice?['h1','h2','h3','h4','h5']:[]),'history'];
+      pnav.innerHTML=subTabs.map(k=>`<button type="button" data-tab="${k}" class="${state.tab===k?'selected':''}" aria-selected="${state.tab===k}">${escapeHTML(LABELS[k])}${k==='mist'&&mistCount?' <span class="flag">'+mistCount+'</span>':''}</button>`).join('');
+    }
+  }
  const L=lesson();el('title').textContent=L.title;el('eyebrow').textContent='Урок '+L.num;el('brand-lesson').textContent='Урок '+L.num;
  el('storage-alert').hidden=storageOK;
  el('slow-btn').textContent=state.prefs.slow?'Озвучка 0.7×':'Озвучка 1×';
@@ -252,7 +266,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(b.id==='dialogue-read'){D.dialogueRevealed=true;persist();showHomework();}
  if(b.id==='dialogue-check'){if(L.dialogueQuestions.some((_,i)=>D.dialogueAnswers[i]===undefined||D.dialogueAnswers[i]==='')){el('homework-status').textContent='Сначала ответь на пять вопросов диалога; черновик сохранён.';return;}D.dialogueRevealed=true;persist();showHomework();}
 });
-window.addEventListener('hashchange',()=>{if(location.hash==='#homework13')navTab('homework');if(location.hash==='#homework14')navTab('homework14');if(location.hash==='#homework15'){state.lesson='15';navTab('h1');}});
+window.addEventListener('hashchange',()=>{if(location.hash==='#homework13')navTab('homework');if(location.hash==='#homework14')navTab('homework14');if(location.hash==='#homework15'){state.lesson='15';navTab('h1');}if(location.hash==='#homework16'){state.lesson='16';navTab('h1');}});
 
 
 function showConversation(){
@@ -268,7 +282,7 @@ function showTheory(){const L=lesson();const sections=L.theory.map((s,i)=>`<sect
  el('body').innerHTML=`<div class="stats"><span class="tag">${L.theory.length} тем</span><span class="tag">${L.vocab.length} слов и фраз</span><span class="tag">Уровень A2</span></div><p class="hint">Разверни нужную тему, затем переходи к тренировке. Примеры из базы занятий и дополнительные учебные примеры.</p>${sections}${L.townContexts?`<section class="section"><h2>12 мест в вымышленном городе</h2><p class="hint">Авторские текстовые ситуации, а не карта из учебника. Это управляемое закрепление слов; собственные маршруты по карте оставлены на следующее занятие.</p>${L.townContexts.map(c=>`<details><summary>${escapeHTML(c.place)}</summary><p>${escapeHTML(c.en)}<br>${escapeHTML(c.ru)}</p></details>`).join('')}</section>`:''}<section class="section"><h2>Как закреплять</h2><p>Пройди блок на 80% или выше <b>два раза подряд</b>, затем переходи к следующему уровню. Ошибки исчезают после двух правильных ответов подряд.</p><button type="button" class="btn" data-tab="l1">Начать уровень 1 →</button></section><nav class="other-apps" aria-label="Другие приложения"><a href="./words/">Тренажёр слов</a><a href="./reader/">Читалка</a></nav>`;
  el('footer').hidden=true;
 }
-function showWords(){const L=lesson();el('body').innerHTML=`<div class="quizhead"><h2>Словарь · ${L.vocab.length}</h2><p>Английский → перевод → произношение</p></div><div class="lessonwords">${L.vocab.map(v=>`<div class="word"><div class="wordtop"><strong>${escapeHTML(v.en)}</strong>${speaker(v.en)}</div><span class="trans">${escapeHTML(v.ru)}</span><span class="pron">[${escapeHTML(v.pron)}]</span></div>`).join('')}</div>`;el('footer').hidden=true;}
+function showWords(){const L=lesson();el('body').innerHTML=`<div class="quizhead"><h2>Словарь темы · ${L.vocab.length}</h2><p>Слово / чанк → перевод → произношение и пример</p></div><div class="actions" style="margin-bottom:12px"><a class="btn primary" href="./words/">Открыть тренажёр слов →</a><button type="button" class="btn subtle" data-tab="l1">Проверить себя (Уровень 1)</button></div><div class="lessonwords">${L.vocab.map(v=>{const pr=v.pron||(v.tr||'').replace(/^\[|\]$/g,'');return `<div class="word"><div class="wordtop"><strong>${escapeHTML(v.en)}</strong>${speaker(v.en)}</div><span class="trans">${escapeHTML(v.ru)}</span>${pr?`<span class="pron">[${escapeHTML(pr)}]</span>`:''}${v.ex?`<div class="hint" style="margin-top:4px">${escapeHTML(v.ex)}</div>`:''}</div>`}).join('')}</div>`;el('footer').hidden=true;}
 function showHistory(){const P=prog();const attempts=P.attempts;
  const recent=attempts.map(a=>`<details class="history-item"><summary>${escapeHTML(LABELS[a.mode]||a.mode)}${a.mode==='l1'&&a.direction?' ('+(a.direction==='en'?'EN→RU':'RU→EN')+')':''} · ${fmt(a.at)} · ${a.score}/${a.n} (${a.percentage}%) ${a.counts?'· ошибки '+a.counts.incorrect+' · пропущено '+a.counts.skipped+' · не оценено '+a.counts.ungraded:''} ${a.percentage>=80?'✓':''}</summary><div class="history-details">${a.items.map((r,i)=>`<div class="entry"><strong>${i+1}. ${r.status==='skipped'?'Пропущено':r.ok?'✓':'✕'} ${escapeHTML(r.question)}</strong><br>Твой ответ: ${escapeHTML(r.answer)}<br>Правильно: ${escapeHTML(r.correct)}<br>${r.errorPart?'<br>Конкретная ошибка: '+escapeHTML(r.errorPart):''}<br>Почему: ${escapeHTML(r.why)}<br>Правило: ${escapeHTML(r.rule||r.assessment?.rule||r.why)}<br>Пример: ${escapeHTML(r.assessment?.example||r.extraExample||lessons.answerRules?.[state.lesson+'/'+r.key]?.example?.en||r.correct)} — ${escapeHTML(r.assessment?.exampleRu||r.extraRu||lessons.answerRules?.[state.lesson+'/'+r.key]?.example?.ru||r.question)}</div>`).join('')}</div></details>`).join('');
  el('body').innerHTML=`<div class="quizhead"><h2>История и прогресс</h2><span class="tag">${attempts.length} попыток</span></div><section class="section"><h2>Слабые темы</h2>${Object.entries(categoryNames).map(([c,n])=>'<p>'+n+': '+Object.values(P.mistakes).filter(m=>(m.category||'other')===c).length+'</p>').join('')}<button type="button" class="btn" data-tab="weak">Дополнительная практика</button><h2>Пройденные уровни</h2>${EXERCISE.filter(m=>m!=='mist').map(m=>{const a=attempts.filter(x=>x.mode===m);return `<p>${escapeHTML(LABELS[m])}: ${a.length?a[0].percentage+'% (последняя)':'ещё нет попыток'} ${masteryLevel(state.lesson,m)?'· ✓ два раза подряд':''}</p>`}).join('')}<p class="hint">История сохраняется в этом браузере по адресу сайта, даже когда открываешь следующий блок. На другом устройстве нужен импорт JSON.</p></section><div class="actions"><button class="btn" type="button" id="export-btn">Экспорт JSON</button><button class="btn subtle" type="button" id="import-btn">Импорт JSON</button></div><div class="spacer"></div>${(P.pendingAttempts||[]).map(b=>`<details class="history-item"><summary>Сохранено без полной оценки · ${escapeHTML(LABELS[b.mode]||b.mode)}</summary>${b.items.map(q=>`<p><b>Задание:</b> ${escapeHTML(q.prompt)}<br><b>Мой ответ:</b> ${escapeHTML(snapshotAnswer(q,b))}<br><b>Образец:</b> ${escapeHTML(q.correct)}<br><b>Статус:</b> ${grade(q,b)===true?'локально верно':grade(q,b)===false?'подтверждённая ошибка':grade(q,b)==='skipped'?'пропущено':'не оценено'}</p>`).join('')}</details>`).join('')}${recent||'<p class="hint">Проверенных блоков пока нет. После первой проверки ответы с объяснениями появятся здесь.</p>'}`;
@@ -363,6 +377,7 @@ window.addEventListener('error',e=>{const banner=el('error-banner');if(banner){b
 if(location.hash==='#homework13'){state.lesson='13';state.tab='homework';}
 if(location.hash==='#homework14'){state.lesson='14';state.tab='homework14';}
 if(location.hash==='#homework15'){state.lesson='15';state.tab='h1';}
+if(location.hash==='#homework16'){state.lesson='16';state.tab='h1';}
 window.__reviewDebug={getState:()=>JSON.parse(JSON.stringify(state)),lessonCount:records.length,storageOK:()=>storageOK};
 const footerObserver=new ResizeObserver(()=>{document.documentElement.style.setProperty('--review-footer-height',el('footer').hidden?'0px':el('footer').getBoundingClientRect().height+'px')});footerObserver.observe(el('footer'));
 function keyboardLayout(){const v=window.visualViewport;document.body.classList.toggle('keyboard-open',!!v&&innerHeight-v.height-v.offsetTop>140);}window.visualViewport?.addEventListener('resize',keyboardLayout);window.visualViewport?.addEventListener('scroll',keyboardLayout);

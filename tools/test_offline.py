@@ -71,7 +71,7 @@ try:
       if '.workers.dev' in r.request.url or 'api.openai.com' in r.request.url:calls.append(r.request.url)
       r.abort()
     context.route('**/*',route)
-    page.goto(url);page.locator('#lesson-select').select_option('05');page.locator('#view-nav [data-tab="l4"]').click()
+    page.goto(url);page.locator('#lesson-select').select_option('05');page.locator('#view-nav [data-tab="l1"]').click();page.locator('#practice-nav [data-tab="l4"]').click()
     # Submit one actual clicked token; every other task remains empty.
     page.locator('.qcard').first.locator('[data-word-add]').first.click();assert page.locator('#check-btn').is_enabled()
     page.locator('#check-btn').click();st=page.evaluate("__reviewDebug.getState().drafts['05/l4']")
@@ -93,7 +93,7 @@ try:
     assert page.locator('#footer').evaluate("e=>getComputedStyle(e).position")=='static'
     page.evaluate("delete visualViewport.height;visualViewport.dispatchEvent(new Event('resize'))")
 
-    page.locator('#lesson-select').select_option('13');page.locator('#view-nav [data-tab="l5"]').click()
+    page.locator('#lesson-select').select_option('13');page.locator('#view-nav [data-tab="l1"]').click();page.locator('#practice-nav [data-tab="l5"]').click()
     page.locator('[data-answer-text]').first.fill('My own ambiguous translation.');page.locator('#check-btn').click()
     assert page.locator('#smart-retry').count()==1 and 'Правильный вариант:' in page.locator('.explanation').first.inner_text()
     assert page.evaluate("__reviewDebug.getState().drafts['13/l5'].counts.ungraded")==1
