@@ -31307,5 +31307,460 @@
       "ru": "Я не слышал никаких хороших новостей.",
       "source": "Урок 16 — Complete Chaos"
     }
+  },
+  "17/l3:0": {
+    "accept": [
+      "cycle"
+    ],
+    "bad": [],
+    "why": "I + V1 cycle.",
+    "example": {
+      "en": "I usually cycle (cycle) to work.",
+      "ru": "usually → Present Simple.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:1": {
+    "accept": [
+      "doesn't need",
+      "does not need"
+    ],
+    "bad": [],
+    "why": "he + doesn't + V1 need.",
+    "example": {
+      "en": "He doesn't need (not need) to go on the roads.",
+      "ru": "Present Simple, he.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:2": {
+    "accept": [
+      "does the train leave"
+    ],
+    "bad": [],
+    "why": "does + the train + V1 leave.",
+    "example": {
+      "en": "What time does the train leave (the train / leave)?",
+      "ru": "Расписание → Present Simple.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:3": {
+    "accept": [
+      "hired"
+    ],
+    "bad": [],
+    "why": "hire → hired.",
+    "example": {
+      "en": "We hired (hire) a vehicle at the airport last summer.",
+      "ru": "last summer → Past Simple.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:4": {
+    "accept": [
+      "are looking"
+    ],
+    "bad": [],
+    "why": "they + are + looking.",
+    "example": {
+      "en": "Right now they are looking (look) for somewhere to park.",
+      "ru": "right now → Present Continuous.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:5": {
+    "accept": [
+      "were waiting"
+    ],
+    "bad": [],
+    "why": "we + were + waiting.",
+    "example": {
+      "en": "While we were waiting (wait) at the service station, the bus left.",
+      "ru": "while → Past Continuous.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:6": {
+    "accept": [
+      "did he charge"
+    ],
+    "bad": [],
+    "why": "did + he + V1 charge.",
+    "example": {
+      "en": "How much did he charge (he / charge) you?",
+      "ru": "Вопрос в Past Simple.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l3:7": {
+    "accept": [
+      "were waiting"
+    ],
+    "bad": [],
+    "why": "we were waiting.",
+    "example": {
+      "en": "When the strike started, we were waiting (wait) at the station.",
+      "ru": "Фон в прошлом → Past Continuous.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l4:0": {
+    "accept": [
+      "I usually cycle to work."
+    ],
+    "bad": [],
+    "why": "Present Simple для привычки.",
+    "example": {
+      "en": "I usually cycle to work.",
+      "ru": "Обычно я езжу на работу на велосипеде.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l4:1": {
+    "accept": [
+      "We are looking for somewhere to park."
+    ],
+    "bad": [],
+    "why": "Present Continuous: are + V-ing.",
+    "example": {
+      "en": "We are looking for somewhere to park.",
+      "ru": "Мы ищем, где припарковаться.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l4:2": {
+    "accept": [
+      "I was stuck in a traffic jam."
+    ],
+    "bad": [],
+    "why": "Состояние в прошлом: was stuck.",
+    "example": {
+      "en": "I was stuck in a traffic jam.",
+      "ru": "Я застрял в пробке.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l4:3": {
+    "accept": [
+      "When the strike started we were waiting."
+    ],
+    "bad": [],
+    "why": "Короткое событие (started) + фон (were waiting).",
+    "example": {
+      "en": "When the strike started we were waiting.",
+      "ru": "Когда началась забастовка, мы ждали.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l4:4": {
+    "accept": [
+      "He told me my card was not active."
+    ],
+    "bad": [],
+    "why": "told me + wasn't active (состояние).",
+    "example": {
+      "en": "He told me my card was not active.",
+      "ru": "Он сказал мне, что моя карта не активна.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l4:5": {
+    "accept": [
+      "It does not matter to me."
+    ],
+    "bad": [],
+    "why": "Устойчивая фраза с урока 22.12.",
+    "example": {
+      "en": "It does not matter to me.",
+      "ru": "Мне это не важно.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l5:0": {
+    "accept": [
+      "I usually cycle to work."
+    ],
+    "bad": [],
+    "why": "Present Simple: usually + cycle.",
+    "example": {
+      "en": "I usually cycle to work.",
+      "ru": "Обычно я езжу на работу на велосипеде.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l5:1": {
+    "accept": [
+      "Yesterday I was stuck in a traffic jam for an hour.",
+      "I was stuck in a traffic jam for an hour yesterday."
+    ],
+    "bad": [],
+    "why": "was stuck in a traffic jam for an hour.",
+    "example": {
+      "en": "Yesterday I was stuck in a traffic jam for an hour.",
+      "ru": "Вчера я застрял в пробке на час.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l5:2": {
+    "accept": [
+      "When the strike started, we were waiting at the station.",
+      "When the strike started we were waiting at the station."
+    ],
+    "bad": [],
+    "why": "When + V2, Past Continuous (were waiting).",
+    "example": {
+      "en": "When the strike started, we were waiting at the station.",
+      "ru": "Когда началась забастовка, мы ждали на станции.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l5:3": {
+    "accept": [
+      "He didn't ride a motorbike.",
+      "He did not ride a motorbike."
+    ],
+    "bad": [],
+    "why": "didn't + V1 ride (не wasn't ride).",
+    "example": {
+      "en": "He didn't ride a motorbike.",
+      "ru": "Он не ездил на мотоцикле.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/l5:4": {
+    "accept": [
+      "It doesn't matter to me.",
+      "It does not matter to me."
+    ],
+    "bad": [],
+    "why": "It doesn't matter to me.",
+    "example": {
+      "en": "It doesn't matter to me.",
+      "ru": "Мне это не важно.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/fix:0": {
+    "accept": [
+      "He is working now."
+    ],
+    "bad": [],
+    "why": "В Present Continuous после is нужен V-ing: is working.",
+    "example": {
+      "en": "He is working now.",
+      "ru": "Он сейчас работает.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/fix:1": {
+    "accept": [
+      "I usually go to work by car."
+    ],
+    "bad": [],
+    "why": "usually — привычка (Present Simple), без am + -ing.",
+    "example": {
+      "en": "I usually go to work by car.",
+      "ru": "Я обычно езжу на работу на машине.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/fix:2": {
+    "accept": [
+      "Look, the train is coming."
+    ],
+    "bad": [],
+    "why": "После is нужен V-ing: is coming.",
+    "example": {
+      "en": "Look, the train is coming.",
+      "ru": "Смотри, поезд едет.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/fix:3": {
+    "accept": [
+      "She doesn't need a licence.",
+      "She does not need a licence."
+    ],
+    "bad": [],
+    "why": "С she в Present Simple используем doesn't.",
+    "example": {
+      "en": "She doesn't need a licence.",
+      "ru": "Ей не нужны права.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/fix:4": {
+    "accept": [
+      "We are late."
+    ],
+    "bad": [],
+    "why": "С we всегда are (в прошлом — were).",
+    "example": {
+      "en": "We are late.",
+      "ru": "Мы опаздываем.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/fix:5": {
+    "accept": [
+      "He didn't ride a motorbike.",
+      "He did not ride a motorbike."
+    ],
+    "bad": [],
+    "why": "ride — действие, поэтому в Past Simple didn't ride.",
+    "example": {
+      "en": "He didn't ride a motorbike.",
+      "ru": "Он не ездил на мотоцикле.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h3:0": {
+    "accept": [
+      "is taking"
+    ],
+    "bad": [],
+    "why": "he + is + taking.",
+    "example": {
+      "en": "Look! He is taking (take) a practical test.",
+      "ru": "Look! → Present Continuous.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h3:1": {
+    "accept": [
+      "were"
+    ],
+    "bad": [],
+    "why": "they were.",
+    "example": {
+      "en": "They were (be) on strike last week.",
+      "ru": "last week + they.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h3:2": {
+    "accept": [
+      "travel"
+    ],
+    "bad": [],
+    "why": "can + V1 travel.",
+    "example": {
+      "en": "You can travel (travel) on all the lines with a travel card.",
+      "ru": "После can — V1.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h3:3": {
+    "accept": [
+      "was"
+    ],
+    "bad": [],
+    "why": "there was.",
+    "example": {
+      "en": "There was (be) a really fast rail service last year.",
+      "ru": "last year + единственное число.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h4:0": {
+    "accept": [
+      "He is working now."
+    ],
+    "bad": [],
+    "why": "Present Continuous: is + V-ing.",
+    "example": {
+      "en": "He is working now.",
+      "ru": "Он сейчас работает.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h4:1": {
+    "accept": [
+      "They stopped at a service station yesterday."
+    ],
+    "bad": [],
+    "why": "Past Simple: stopped (удвоение p).",
+    "example": {
+      "en": "They stopped at a service station yesterday.",
+      "ru": "Вчера они остановились на заправке.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h4:2": {
+    "accept": [
+      "I am cycling to work now."
+    ],
+    "bad": [],
+    "why": "Present Continuous: am cycling.",
+    "example": {
+      "en": "I am cycling to work now.",
+      "ru": "Сейчас я еду на работу на велосипеде.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h4:3": {
+    "accept": [
+      "The rail service was fast last year."
+    ],
+    "bad": [],
+    "why": "Past Simple с to be: was.",
+    "example": {
+      "en": "The rail service was fast last year.",
+      "ru": "В прошлом году ж/д сообщение было быстрым.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h5:0": {
+    "accept": [
+      "He is working now."
+    ],
+    "bad": [],
+    "why": "Present Continuous: is working.",
+    "example": {
+      "en": "He is working now.",
+      "ru": "Он сейчас работает.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h5:1": {
+    "accept": [
+      "I usually go to work by car.",
+      "I usually drive to work."
+    ],
+    "bad": [],
+    "why": "Present Simple: usually + go/drive.",
+    "example": {
+      "en": "I usually go to work by car.",
+      "ru": "Я обычно езжу на работу на машине.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h5:2": {
+    "accept": [
+      "She doesn't need a licence.",
+      "She does not need a licence.",
+      "She doesn't need a license."
+    ],
+    "bad": [],
+    "why": "she + doesn't + V1 need.",
+    "example": {
+      "en": "She doesn't need a licence.",
+      "ru": "Ей не нужны права.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
+  },
+  "17/h5:3": {
+    "accept": [
+      "While we were waiting, the bus left.",
+      "While we were waiting the bus left."
+    ],
+    "bad": [],
+    "why": "while + Past Continuous, Past Simple.",
+    "example": {
+      "en": "While we were waiting, the bus left.",
+      "ru": "Пока мы ждали, автобус уехал.",
+      "source": "Урок 17 — 5 времён и стоп-ошибки"
+    }
   }
 }

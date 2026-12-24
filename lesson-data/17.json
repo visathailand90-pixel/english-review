@@ -1,0 +1,213 @@
+{
+  "id": "17",
+  "num": "17",
+  "title": "5 времён и 4 стоп-ошибки + ДЗ 22.12",
+  "date": "22.12",
+  "summary": "Шпаргалка по 5 формам (to be, Present Simple, Present Continuous, Past Simple, Past Continuous), 4 главные стоп-ошибки, разбор речи с урока 22.12 (discuss, say/tell, argue, there is/was) и домашка по дням (Wed–Sat).",
+  "theory": [
+    {
+      "h": "1. Пять главных форм (шпаргалка на 1 экран)",
+      "text": [
+        "**Зачем нужно:** быстро выбирать правильное время по смыслу и слову-маркеру, не путая `was/were`, `did` и `-ing`."
+      ],
+      "table": [
+        ["Форма и когда нужна", "Схема + маркеры"],
+        ["to be (кто / где / какой, нет действия)", "am / is / are · was / were (now, yesterday)"],
+        ["Present Simple (привычка, факт)", "V1 / V-s (usually, every day, often)"],
+        ["Present Continuous (прямо сейчас)", "am / is / are + V-ing (now, look!, right now)"],
+        ["Past Simple (факт / короткое в прошлом)", "V2 · didn't + V1 (yesterday, last week, ago)"],
+        ["Past Continuous (процесс шёл в прошлом)", "was / were + V-ing (at 5 p.m., while, when)"]
+      ],
+      "ex": [
+        ["I usually cycle to work.", "Обычно я езжу на работу на велосипеде (Present Simple)."],
+        ["I am looking for somewhere to park now.", "Прямо сейчас я ищу, где припарковаться (Present Continuous)."],
+        ["At 8 p.m. yesterday I was driving home.", "Вчера в 8 вечера я ехал домой (Past Continuous)."]
+      ],
+      "warn": [
+        "Не ставь два времени сразу: либо привычка (he works), либо процесс сейчас (he is working)."
+      ],
+      "practice": {
+        "q": "Скажи про себя 1 пример в Present Simple и 1 в Past Continuous.",
+        "a": "I usually cycle to work. / At 8 p.m. I was driving home."
+      }
+    },
+    {
+      "h": "2. Четыре «стоп-ошибки» (проверяй каждый раз!)",
+      "text": [
+        "**Зачем нужно:** закрыть 4 самые частые ошибки в упражнениях и речи."
+      ],
+      "table": [
+        ["Неправильно (стоп!)", "Правильно"],
+        ["he is work", "he works / he is working"],
+        ["I was watched / he wasn't ride", "I watched / he didn't ride"],
+        ["they was / we is", "they were / we are"],
+        ["I was drive / she was cycle", "I was driving / she was cycling"]
+      ],
+      "ex": [
+        ["He didn't ride a motorbike.", "Он не ездил на мотоцикле (есть действие ride → didn't, не wasn't)."],
+        ["My card wasn't active.", "Моя карта не была активна (нет действия, состояние → wasn't)."]
+      ],
+      "warn": [
+        "После was / were стоит либо V-ing (was driving), либо прилагательное/место (was stuck, wasn't active) — никогда не V1 и не V-ed!"
+      ],
+      "practice": {
+        "q": "Исправь: He wasn't ride a bike. / My card didn't active.",
+        "a": "He didn't ride a bike. / My card wasn't active."
+      }
+    },
+    {
+      "h": "3. Past Simple vs Past Continuous (when / while)",
+      "text": [
+        "**Зачем нужно:** связывать длинный фон и короткое событие в одном предложении.",
+        "**Схема:** `while + длинный процесс (was/were + V-ing)`; `when + короткое событие (V2)`."
+      ],
+      "table": [
+        ["Связка", "Пример"],
+        ["Длинный фон + when + событие", "I was driving to work when the flight was cancelled."],
+        ["When + событие, длинный фон", "When the strike started, we were waiting at the station."],
+        ["While + два процесса сразу", "While I was waiting for the train, I was reading about the rail service."]
+      ],
+      "ex": [
+        ["When the strike started, we were waiting at the station.", "Когда началась забастовка, мы ждали на станции."],
+        ["While we were waiting at the service station, the bus left.", "Пока мы ждали на заправке, автобус уехал."]
+      ],
+      "warn": [
+        "Неправильно: When the strike was starting, we waited → Правильно: When the strike started, we were waiting."
+      ],
+      "practice": {
+        "q": "Поставь в правильные формы: While we (wait), the bus (leave).",
+        "a": "While we were waiting, the bus left."
+      }
+    },
+    {
+      "h": "4. Живые фразы и ловушки с урока 22.12",
+      "text": [
+        "**Зачем нужно:** звучать естественно в рассказе о проблемах с транспортом и не путать предлоги."
+      ],
+      "table": [
+        ["Ловушка / слово", "Как правильно"],
+        ["discuss about", "discuss something (БЕЗ about!): discuss this problem"],
+        ["said me / told", "told him (кому-то) / said (что-то, без «кому»)"],
+        ["had an argument / argue", "We argued. / We had an argument about my card."],
+        ["don't worry me", "It doesn't matter to me. / I wasn't worried about it."],
+        ["there is / there was", "There is a traffic jam. / There was a concert."],
+        ["leave → left, give → gave", "I left the bus. / I gave him my travel card."]
+      ],
+      "ex": [
+        ["I gave him my travel card, but he told me it wasn't active.", "Я дал ему проездной, но он сказал, что карта не активна."],
+        ["It doesn't matter to me.", "Для меня это не важно (естественная фраза)."]
+      ],
+      "warn": [
+        "Неправильно: He said me / I discussed about it → Правильно: He told me / I discussed it."
+      ],
+      "practice": {
+        "q": "Исправь: He said me that my card didn't active.",
+        "a": "He told me that my card wasn't active."
+      }
+    }
+  ],
+  "vocab": [
+    {"en": "a traffic jam", "ru": "пробка", "pron": "э трэ́-фик джэм", "ex": "I was stuck in a traffic jam for an hour yesterday."},
+    {"en": "look for somewhere to park", "ru": "искать, где припарковаться", "pron": "лук фо са́м-уэа ту пак", "ex": "We are looking for somewhere to park right now."},
+    {"en": "a service station on the motorway", "ru": "заправка / станция отдыха на трассе", "pron": "э сё-вис стэ́й-шэн он зэ мо́у-тэ-уэй", "ex": "They usually stop at a service station on the motorway."},
+    {"en": "the flight is cancelled", "ru": "рейс отменён", "pron": "зэ флайт из кэ́н-сэлд", "ex": "Our flight is cancelled because of the strike."},
+    {"en": "air traffic controllers are on strike", "ru": "авиадиспетчеры бастуют", "pron": "э́а трэ́-фик кэн-тро́у-лэз а он страйк", "ex": "Air traffic controllers are on strike this week."},
+    {"en": "a fast rail service", "ru": "быстрое ж/д сообщение", "pron": "э фаст рэйл сё-вис", "ex": "There is a really fast rail service between Rome and Milan."},
+    {"en": "a travel card", "ru": "проездной", "pron": "э трэ́-вэл кад", "ex": "You can travel on all the lines with a travel card."},
+    {"en": "a cycle lane", "ru": "велодорожка", "pron": "э са́й-кл лэйн", "ex": "I cycle to work because there is a good cycle lane."},
+    {"en": "hire a vehicle", "ru": "взять машину напрокат", "pron": "ха́й-э э ви́-и-кл", "ex": "We hired a vehicle at the airport last summer."},
+    {"en": "a licence / a practical test", "ru": "права / практический экзамен", "pron": "э ла́й-сэнс / э прэ́к-ти-кл тэст", "ex": "He is taking a practical test of his riding skills now."},
+    {"en": "have an argument", "ru": "поспорить, поругаться", "pron": "хэв эн а́-гью-мэнт", "ex": "We had an argument about my travel card."},
+    {"en": "it doesn't matter to me", "ru": "мне это не важно / всё равно", "pron": "ит да́-зэнт мэ́-тэ ту ми", "ex": "He didn't believe me, but it doesn't matter to me."},
+    {"en": "discuss something", "ru": "обсуждать что-то (без about)", "pron": "дис-ка́с са́м-син", "ex": "We discussed the problem together."},
+    {"en": "get on / get off the bus", "ru": "сесть в / выйти из автобуса", "pron": "гэт он / гэт оф зэ бас", "ex": "A transport worker got on the bus."}
+  ],
+  "l2": [
+    {"q": "I ___ stuck in a traffic jam for an hour yesterday.", "o": ["am", "was", "were"], "a": 1, "why": "yesterday + состояние (stuck) для I → was.", "hint": "Wednesday Task 1"},
+    {"q": "Look! The traffic controllers ___.", "o": ["strike", "are striking", "striking"], "a": 1, "why": "Маркер Look! (прямо сейчас) → Present Continuous: are striking.", "hint": "Thursday Task 1"},
+    {"q": "My brother ___ to work every day.", "o": ["cycles", "is cycling", "cycle"], "a": 0, "why": "every day (привычка) + he → Present Simple с -s: cycles.", "hint": "Thursday Task 1"},
+    {"q": "Sorry, we're late — we ___ for somewhere to park right now.", "o": ["look", "are looking", "looking"], "a": 1, "why": "right now → Present Continuous: are looking.", "hint": "Thursday Task 1"},
+    {"q": "How much ___ you yesterday?", "o": ["he charged", "did he charge", "was he charge"], "a": 1, "why": "Вопрос в Past Simple с действием: did + he + V1 charge.", "hint": "Friday Task 1"},
+    {"q": "The passengers ___ tired after the flight.", "o": ["was", "were", "did"], "a": 1, "why": "passengers (они, мн. ч.) + состояние tired → were.", "hint": "Friday Task 1"},
+    {"q": "She ___ to work yesterday.", "o": ["wasn't cycle", "didn't cycle", "didn't cycled"], "a": 1, "why": "Отрицание с действием в Past Simple: didn't + V1 cycle.", "hint": "Friday Task 2"},
+    {"q": "While we ___ at the service station, the bus left.", "o": ["waited", "were waiting", "was waiting"], "a": 1, "why": "while + длительный фон для we → were waiting.", "hint": "Saturday Part A"},
+    {"q": "At 8 p.m. yesterday I ___ home.", "o": ["drove", "was driving", "was drive"], "a": 1, "why": "Точный момент в прошлом (at 8 p.m. yesterday) → Past Continuous: was driving.", "hint": "Saturday Part A"},
+    {"q": "He ___ me that my card wasn't active.", "o": ["said", "told", "spoke"], "a": 1, "why": "Если указываем КОМУ (me / him), используем told.", "hint": "Урок 22.12"}
+  ],
+  "l3": [
+    {"q": "I usually ___ (cycle) to work.", "a": ["cycle"], "hint": "usually → Present Simple.", "why": "I + V1 cycle."},
+    {"q": "He ___ (not need) to go on the roads.", "a": ["doesn't need", "does not need"], "hint": "Present Simple, he.", "why": "he + doesn't + V1 need."},
+    {"q": "What time ___ (the train / leave)?", "a": ["does the train leave"], "hint": "Расписание → Present Simple.", "why": "does + the train + V1 leave."},
+    {"q": "We ___ (hire) a vehicle at the airport last summer.", "a": ["hired"], "hint": "last summer → Past Simple.", "why": "hire → hired."},
+    {"q": "Right now they ___ (look) for somewhere to park.", "a": ["are looking"], "hint": "right now → Present Continuous.", "why": "they + are + looking."},
+    {"q": "While we ___ (wait) at the service station, the bus left.", "a": ["were waiting"], "hint": "while → Past Continuous.", "why": "we + were + waiting."},
+    {"q": "How much ___ (he / charge) you?", "a": ["did he charge"], "hint": "Вопрос в Past Simple.", "why": "did + he + V1 charge."},
+    {"q": "When the strike started, we ___ (wait) at the station.", "a": ["were waiting"], "hint": "Фон в прошлом → Past Continuous.", "why": "we were waiting."}
+  ],
+  "l4": [
+    {"en": "I usually cycle to work.", "ru": "Обычно я езжу на работу на велосипеде.", "why": "Present Simple для привычки."},
+    {"en": "We are looking for somewhere to park.", "ru": "Мы ищем, где припарковаться.", "why": "Present Continuous: are + V-ing."},
+    {"en": "I was stuck in a traffic jam.", "ru": "Я застрял в пробке.", "why": "Состояние в прошлом: was stuck."},
+    {"en": "When the strike started we were waiting.", "ru": "Когда началась забастовка, мы ждали.", "why": "Короткое событие (started) + фон (were waiting)."},
+    {"en": "He told me my card was not active.", "ru": "Он сказал мне, что моя карта не активна.", "why": "told me + wasn't active (состояние)."},
+    {"en": "It does not matter to me.", "ru": "Мне это не важно.", "why": "Устойчивая фраза с урока 22.12."}
+  ],
+  "l5": [
+    {"ru": "Обычно я езжу на работу на велосипеде.", "a": ["I usually cycle to work."], "why": "Present Simple: usually + cycle."},
+    {"ru": "Вчера я застрял в пробке на час.", "a": ["Yesterday I was stuck in a traffic jam for an hour.", "I was stuck in a traffic jam for an hour yesterday."], "why": "was stuck in a traffic jam for an hour."},
+    {"ru": "Когда началась забастовка, мы ждали на станции.", "a": ["When the strike started, we were waiting at the station.", "When the strike started we were waiting at the station."], "why": "When + V2, Past Continuous (were waiting)."},
+    {"ru": "Он не ездил на мотоцикле.", "a": ["He didn't ride a motorbike.", "He did not ride a motorbike."], "why": "didn't + V1 ride (не wasn't ride)."},
+    {"ru": "Мне это не важно.", "a": ["It doesn't matter to me.", "It does not matter to me."], "why": "It doesn't matter to me."}
+  ],
+  "l6": [
+    {"q": "Say 5 quick sentences about yourself — one for each form (to be, Present Simple, Present Continuous, Past Simple, Past Continuous).", "ru": "Скажи 5 коротких фраз про себя — по одной на каждую из 5 форм (мини-тест перед ДЗ).", "start": "I am… / I usually… / Right now I am… / Yesterday I… / At 8 p.m. I was…", "model": "I am at home now. I usually drive to work. Right now I am studying English. Yesterday I was stuck in a traffic jam. At 8 p.m. I was driving home."},
+    {"q": "Tell 3 sentences about yesterday's journeys using yesterday / last week (Friday Task 3).", "ru": "Расскажи 3 предложения о недавних поездках с yesterday / last week.", "start": "Yesterday I… Last week…", "model": "Yesterday I went to the gym by car. I was stuck in a traffic jam for twenty minutes. Last week I took a taxi to the station."}
+  ],
+  "fix": [
+    {"wrong": "He is work now.", "ru": "Он сейчас работает.", "a": ["He is working now."], "why": "В Present Continuous после is нужен V-ing: is working."},
+    {"wrong": "I usually am going to work by car.", "ru": "Я обычно езжу на работу на машине.", "a": ["I usually go to work by car."], "why": "usually — привычка (Present Simple), без am + -ing."},
+    {"wrong": "Look, the train is come.", "ru": "Смотри, поезд едет.", "a": ["Look, the train is coming."], "why": "После is нужен V-ing: is coming."},
+    {"wrong": "She don't need a licence.", "ru": "Ей не нужны права.", "a": ["She doesn't need a licence.", "She does not need a licence."], "why": "С she в Present Simple используем doesn't."},
+    {"wrong": "We is late.", "ru": "Мы опаздываем.", "a": ["We are late."], "why": "С we всегда are (в прошлом — were)."},
+    {"wrong": "He wasn't ride a motorbike.", "ru": "Он не ездил на мотоцикле.", "a": ["He didn't ride a motorbike.", "He did not ride a motorbike."], "why": "ride — действие, поэтому в Past Simple didn't ride."}
+  ],
+  "homework": [
+    {"en": "Wednesday (to be + Present Simple)", "ru": "Среда — 10 минут: am/is/are/was/were + Present Simple", "pr": "уэ́нз-ди", "rule": "Проверяй: есть действие → V1/Vs/do/does; нет действия → am/is/are/was/were.", "ex": "Our flight is cancelled. What time does the train leave?", "exru": "Наш рейс отменён. Во сколько отправляется поезд?"},
+    {"en": "Thursday (Present Simple vs Continuous)", "ru": "Четверг — 10 минут: выбор формы + 5 стоп-ошибок", "pr": "сёз-ди", "rule": "Привычка (every day) → V1/Vs; прямо сейчас (Look!, now) → am/is/are + V-ing.", "ex": "My brother cycles every day. Look! They are striking.", "exru": "Брат ездит каждый день. Смотри! Они бастуют."},
+    {"en": "Friday (Past Simple: was/were vs V2)", "ru": "Пятница — 10 минут: was/were или V2/didn't + 3 фразы устно", "pr": "фра́й-ди", "rule": "Состояние → was/were; действие → V2 / did + V1 / didn't + V1.", "ex": "The passengers were tired. We hired a vehicle.", "exru": "Пассажиры устали. Мы арендовали машину."},
+    {"en": "Saturday (Mixed practice + Vocabulary)", "ru": "Суббота — микс 5 времён + лексика + переписывание", "pr": "сэ́-тэ-ди", "rule": "Перед сдачей проверь 6 пунктов чек-листа (маркер, was/were + V-ing, -s, were для we/you/they).", "ex": "While we were waiting at the service station, the bus left.", "exru": "Пока мы ждали на заправке, автобус уехал."}
+  ],
+  "homeworkInstructions": "Домашка от 22.12 (по дням: Wed–Sat): 1) Повтори 5 формул и 4 стоп-ошибки; 2) Сделай 3-минутный устный мини-тест; 3) Пройди упражнения Wednesday, Thursday, Friday, Saturday.",
+  "homeworkPractice": {
+    "h1": [
+      {"q": "a service station on the motorway", "o": ["заправка / станция отдыха на трассе", "велодорожка", "проездной"], "a": 0, "why": "service station — станция обслуживания/заправка на магистрали."},
+      {"q": "hire a vehicle", "o": ["взять машину напрокат", "искать парковку", "поспорить"], "a": 0, "why": "hire a vehicle — арендовать транспорт."},
+      {"q": "air traffic controllers are on strike", "o": ["авиадиспетчеры бастуют", "рейс задержан", "светофор сломан"], "a": 0, "why": "on strike — на забастовке."},
+      {"q": "have an argument", "o": ["поспорить / поругаться", "обсудить спокойно", "сказать правду"], "a": 0, "why": "argument — спор, ссора."}
+    ],
+    "h2": [
+      {"q": "How much did he charge you? — Eleven dollars plus a ___.", "o": ["tip", "jam", "lane"], "a": 0, "why": "tip — чаевые (Part B1).", "hint": "Vocabulary B1"},
+      {"q": "We can hire a vehicle at the airport — you need a ___.", "o": ["licence", "strike", "jam"], "a": 0, "why": "licence — водительские права (Part B1).", "hint": "Vocabulary B1"},
+      {"q": "I cycle to work — there is a good cycle ___.", "o": ["lane", "tip", "fare"], "a": 0, "why": "cycle lane — велодорожка (Part B1).", "hint": "Vocabulary B1"},
+      {"q": "I was stuck in a traffic ___ for an hour yesterday.", "o": ["jam", "strike", "licence"], "a": 0, "why": "traffic jam — пробка (Part B1).", "hint": "Vocabulary B1"}
+    ],
+    "h3": [
+      {"q": "Look! He ___ (take) a practical test.", "a": ["is taking"], "hint": "Look! → Present Continuous.", "why": "he + is + taking."},
+      {"q": "They ___ (be) on strike last week.", "a": ["were"], "hint": "last week + they.", "why": "they were."},
+      {"q": "You can ___ (travel) on all the lines with a travel card.", "a": ["travel"], "hint": "После can — V1.", "why": "can + V1 travel."},
+      {"q": "There ___ (be) a really fast rail service last year.", "a": ["was"], "hint": "last year + единственное число.", "why": "there was."}
+    ],
+    "h4": [
+      {"en": "He is working now.", "ru": "Он сейчас работает.", "why": "Present Continuous: is + V-ing."},
+      {"en": "They stopped at a service station yesterday.", "ru": "Вчера они остановились на заправке.", "why": "Past Simple: stopped (удвоение p)."},
+      {"en": "I am cycling to work now.", "ru": "Сейчас я еду на работу на велосипеде.", "why": "Present Continuous: am cycling."},
+      {"en": "The rail service was fast last year.", "ru": "В прошлом году ж/д сообщение было быстрым.", "why": "Past Simple с to be: was."}
+    ],
+    "h5": [
+      {"ru": "Он сейчас работает.", "a": ["He is working now."], "why": "Present Continuous: is working."},
+      {"ru": "Я обычно езжу на работу на машине.", "a": ["I usually go to work by car.", "I usually drive to work."], "why": "Present Simple: usually + go/drive."},
+      {"ru": "Ей не нужны права.", "a": ["She doesn't need a licence.", "She does not need a licence.", "She doesn't need a license."], "why": "she + doesn't + V1 need."},
+      {"ru": "Пока мы ждали, автобус уехал.", "a": ["While we were waiting, the bus left.", "While we were waiting the bus left."], "why": "while + Past Continuous, Past Simple."}
+    ]
+  }
+}
