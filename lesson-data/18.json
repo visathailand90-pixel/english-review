@@ -1,0 +1,193 @@
+{
+  "id": "18",
+  "num": "18",
+  "title": "Исчисляемые и неисчисляемые · Quantifiers (26.12)",
+  "date": "26.12",
+  "summary": "Шпаргалка по всем квантификаторам (a lot of, plenty of, many, much, a few, a bit of, some, any, no) через тире с переводом, когда что ставить + текст урока «The situation on the roads» + закрепление there is/are и choose/choice.",
+  "theory": [
+    {
+      "h": "1. Все слова-количества через тире (главная шпаргалка)",
+      "text": [
+        "**Зачем нужно:** точно говорить «много / немного / несколько / нет» и сразу видеть, с какими словами они дружат.",
+        "**Правило 1 секунды:** сначала посмотри на существительное — его **можно посчитать** (`buses, flights, friends, lanes`) или **нельзя** (`traffic, hope, parking, time, trouble, advice`)?"
+      ],
+      "table": [
+        ["Фраза — перевод", "С чем используется"],
+        ["a lot of — много", "С ЛЮБЫМИ (и исчисл., и неисчисл.)"],
+        ["plenty of — много / более чем достаточно", "С ЛЮБЫМИ (plenty of buses / plenty of time)"],
+        ["many — много", "ТОЛЬКО исчисляемые (мн. ч.): not many planes, not many lanes"],
+        ["much — много", "ТОЛЬКО неисчисляемые: not much traffic, not much hope"],
+        ["a few — несколько / немного", "ТОЛЬКО исчисляемые (мн. ч.): a few flights, a few friends"],
+        ["a bit of — немного / чуть-чуть", "ТОЛЬКО неисчисляемые: a bit of trouble (+ фраза a bit of a problem)"],
+        ["some — несколько / немного", "В УТВЕРЖДЕНИЯХ, с любыми: some cycle lanes, some delays"],
+        ["any — какие-нибудь / никаких / любой", "В ВОПРОСАХ и ОТРИЦАНИЯХ (aren't any buses), или «любой» (any bus)"],
+        ["no — нет / никакой", "В утвердительной форме БЕЗ not: There are no buses."]
+      ],
+      "ex": [
+        ["There isn't much traffic because it's a holiday.", "Сейчас не так много пробок/трафика, потому что праздник."],
+        ["There are always plenty of buses.", "Автобусов всегда более чем достаточно."],
+        ["There are some cycle lanes here, but not many.", "Здесь есть несколько велодорожек, но немного."]
+      ],
+      "warn": [
+        "Не ставь два отрицания рядом: НЕ There aren't no buses → Правильно: There aren't any buses ИЛИ There are no buses."
+      ],
+      "practice": {
+        "q": "Что поставишь: ___ traffic (much/many) и ___ buses (plenty of/a bit of)?",
+        "a": "much traffic, plenty of buses"
+      }
+    },
+    {
+      "h": "2. Быстрая проверка: Countable vs Uncountable",
+      "text": [
+        "**Исчисляемые (Countable)** — можно посчитать (1, 2, 3) и добавить `-s`: `a bus → buses`, `a flight → flights`, `a lane → lanes`, `a delay → delays`.",
+        "**Неисчисляемые (Uncountable)** — как масса или понятие, **без `-s`**, всегда **единственное число (`is / was`)**: `traffic`, `parking`, `hope`, `trouble`, `advice`, `information`."
+      ],
+      "table": [
+        ["Можно посчитать (мн. ч. → are)", "Нельзя посчитать (ед. ч. → is)"],
+        ["many / a few / a lot of / plenty of", "much / a bit of / a lot of / plenty of"],
+        ["buses, taxis, friends, planes", "traffic, parking, hope, trouble"],
+        ["cycle lanes, delays, problems", "advice (a piece of advice), information"]
+      ],
+      "ex": [
+        ["There is no underground here, which can be a bit of a problem.", "Здесь нет метро, что иногда немного проблематично."],
+        ["A few friends take taxis, but I can't afford to.", "Несколько друзей ездят на такси, но я не могу себе этого позволить."]
+      ],
+      "warn": [
+        "Нельзя сказать «a some friends»: если уже стоит артикль a — это a few friends!"
+      ],
+      "practice": {
+        "q": "Выбери: There is ___ underground (no/any) и ___ friends take taxis (A few / A some).",
+        "a": "no underground, A few friends"
+      }
+    },
+    {
+      "h": "3. Ловушки с урока 26.12 (choose/choice, both, as well as)",
+      "text": [
+        "**Зачем нужно:** не путать глагол с существительным и красиво связывать два варианта в речи."
+      ],
+      "table": [
+        ["Ловушка / пара", "Как правильно"],
+        ["choose — chose — choice", "choose (выбирать, наст.) · chose (выбрал, прош.) · a choice (выбор, сущ.)"],
+        ["both ... and ... (БЕЗ how!)", "It is used with both countable and uncountable nouns."],
+        ["as well as — а также / как и", "Countable nouns as well as uncountable nouns."],
+        ["can't afford — не по карману", "I can't afford to take taxis. They're not cheap."],
+        ["though (в конце) — хотя", "There are a lot of taxis, though."]
+      ],
+      "ex": [
+        ["I chose this option yesterday.", "Я выбрал этот вариант вчера (chose — прошлое от choose)."],
+        ["You can use «some» with both countable and uncountable nouns.", "Можно использовать some и с исчисляемыми, и с неисчисляемыми."]
+      ],
+      "warn": [
+        "Неправильно: I choice yesterday / both how countable → Правильно: I chose yesterday / both countable and uncountable."
+      ],
+      "practice": {
+        "q": "Как сказать «я выбрал» в прошлом и «выбор» (существительное)?",
+        "a": "I chose (прошлое), a choice (существительное)."
+      }
+    }
+  ],
+  "vocab": [
+    {"en": "a lot of", "ru": "много (с любыми существительными)", "pron": "э лот ов", "ex": "There are a lot of taxis, though."},
+    {"en": "plenty of", "ru": "много, более чем достаточно (с любыми)", "pron": "плэ́н-ти ов", "ex": "There are always plenty of buses."},
+    {"en": "not many", "ru": "не много (только исчисляемые)", "pron": "нот мэ́-ни", "ex": "There are some cycle lanes, but not many."},
+    {"en": "not much", "ru": "не много (только неисчисляемые)", "pron": "нот мач", "ex": "At the moment there isn't much traffic."},
+    {"en": "a few", "ru": "несколько, немного (только исчисляемые)", "pron": "э фью", "ex": "A few friends take taxis."},
+    {"en": "a bit of", "ru": "немного, чуть-чуть (только неисчисляемые)", "pron": "э бит ов", "ex": "It can be a bit of a problem sometimes."},
+    {"en": "some", "ru": "несколько / немного (в утверждениях)", "pron": "сам", "ex": "There are some cycle lanes here."},
+    {"en": "any", "ru": "никаких / какие-нибудь / любой", "pron": "э́-ни", "ex": "There aren't any buses today. I can take any bus."},
+    {"en": "no", "ru": "нет, никакой (без not)", "pron": "ноу", "ex": "There is no underground here."},
+    {"en": "choose → chose", "ru": "выбирать → выбрал (глагол)", "pron": "чуз → чоуз", "ex": "I chose the bus because it's cheap."},
+    {"en": "a choice", "ru": "выбор (существительное)", "pron": "э чойс", "ex": "That's a good choice."},
+    {"en": "can't afford", "ru": "не могу позволить себе по деньгам", "pron": "кант э-фо́д", "ex": "I can't afford to take taxis every day."},
+    {"en": "both ... and ...", "ru": "и то, и другое", "pron": "боус ... энд", "ex": "We use it with both countable and uncountable nouns."},
+    {"en": "as well as", "ru": "а также, точно так же как", "pron": "эз уэ́л эз", "ex": "It works for countable nouns as well as uncountable ones."},
+    {"en": "though", "ru": "хотя (ставится в конце фразы)", "pron": "зоу", "ex": "There are a lot of taxis, though."}
+  ],
+  "l2": [
+    {"q": "At the moment there's not ___ traffic because it's a holiday.", "o": ["many", "much", "a few"], "a": 1, "why": "traffic — неисчисляемое → much.", "hint": "Текст урока 26.12"},
+    {"q": "There aren't ___ buses today because there's a strike.", "o": ["no", "any", "much"], "a": 1, "why": "Уже есть отрицание aren't — двойного отрицания не бывает → any.", "hint": "Текст урока 26.12"},
+    {"q": "There are ___ cycle lanes here, but not many.", "o": ["some", "any", "much"], "a": 0, "why": "Утвердительное предложение → some.", "hint": "Текст урока 26.12"},
+    {"q": "There are some cycle lanes here, but not ___.", "o": ["much", "many", "a bit of"], "a": 1, "why": "cycle lanes — исчисляемые во мн. ч. → many.", "hint": "Текст урока 26.12"},
+    {"q": "There are always ___ buses and it's easy to get to the centre.", "o": ["plenty of", "a bit of", "much"], "a": 0, "why": "plenty of = много/достаточно, подходит к buses (мн. ч.).", "hint": "Текст урока 26.12"},
+    {"q": "I can take ___ bus from the stop near my house. They all go there.", "o": ["any", "many", "much"], "a": 0, "why": "any + ед. число в утверждении = «любой» (любой автобус).", "hint": "Текст урока 26.12"},
+    {"q": "One bad thing is that there's ___ underground here.", "o": ["no", "any", "many"], "a": 0, "why": "Утвердительная форма there's (без not) → no underground.", "hint": "Текст урока 26.12"},
+    {"q": "No underground can be ___ a problem sometimes.", "o": ["a few", "a bit of", "many"], "a": 1, "why": "Устойчивая фраза с ед. ч.: a bit of a problem.", "hint": "Текст урока 26.12"},
+    {"q": "There are ___ taxis, though.", "o": ["a lot of", "much", "a bit of"], "a": 0, "why": "taxis — исчисляемые во мн. ч. → a lot of.", "hint": "Текст урока 26.12"},
+    {"q": "A ___ friends take them, but I can't afford to.", "o": ["some", "few", "much"], "a": 1, "why": "Уже стоит артикль A → только a few friends.", "hint": "Текст урока 26.12"}
+  ],
+  "l3": [
+    {"q": "There isn't ___ (much / many) traffic today.", "a": ["much"], "hint": "traffic — неисчисляемое.", "why": "much traffic."},
+    {"q": "There aren't ___ (no / any) buses today.", "a": ["any"], "hint": "Отрицание aren't → any.", "why": "aren't any buses."},
+    {"q": "There are ___ (some / any) cycle lanes here.", "a": ["some"], "hint": "Утверждение → some.", "why": "some cycle lanes."},
+    {"q": "There is ___ (no / any) underground here.", "a": ["no"], "hint": "Без not → no.", "why": "there is no underground."},
+    {"q": "There are always ___ (plenty of / a bit of) buses.", "a": ["plenty of"], "hint": "Много автобусов.", "why": "plenty of buses."},
+    {"q": "Yesterday I ___ (choose) the train instead of the bus.", "a": ["chose"], "hint": "Прошедшая форма от choose.", "why": "choose → chose."},
+    {"q": "It is used with ___ (both / how) countable and uncountable nouns.", "a": ["both"], "hint": "И то, и другое.", "why": "both ... and ..."},
+    {"q": "I can't ___ (afford / charge) to take taxis every day.", "a": ["afford"], "hint": "Позволить себе по деньгам.", "why": "can't afford."}
+  ],
+  "l4": [
+    {"en": "There is not much traffic today.", "ru": "Сегодня не так много пробок.", "why": "traffic — неисчисляемое, поэтому is и much."},
+    {"en": "There are always plenty of buses.", "ru": "Автобусов всегда более чем достаточно.", "why": "plenty of + мн. ч. buses."},
+    {"en": "There are some cycle lanes here.", "ru": "Здесь есть несколько велодорожек.", "why": "Утверждение → some."},
+    {"en": "There is no underground here.", "ru": "Здесь нет метро.", "why": "there is no + ед. ч. без двойного отрицания."},
+    {"en": "A few friends take taxis.", "ru": "Несколько друзей ездят на такси.", "why": "a few + исчисляемые во мн. ч."},
+    {"en": "I can take any bus.", "ru": "Я могу сесть на любой автобус.", "why": "any в утверждении = «любой»."}
+  ],
+  "l5": [
+    {"ru": "Сегодня не так много трафика.", "a": ["There isn't much traffic today.", "There is not much traffic today."], "why": "traffic — неисчисляемое → isn't much."},
+    {"ru": "Сегодня нет никаких автобусов.", "a": ["There aren't any buses today.", "There are no buses today.", "There are not any buses today."], "why": "Либо aren't any, либо are no (без двойного отрицания)."},
+    {"ru": "Здесь нет метро.", "a": ["There is no underground here.", "There's no underground here.", "There isn't any underground here."], "why": "There is no underground here."},
+    {"ru": "Я не могу позволить себе ездить на такси.", "a": ["I can't afford to take taxis.", "I cannot afford to take taxis.", "I can't afford taxis."], "why": "can't afford (+ to V1)."},
+    {"ru": "Вчера я выбрал поезд.", "a": ["Yesterday I chose the train.", "I chose the train yesterday."], "why": "choose → chose (не choice!)."}
+  ],
+  "l6": [
+    {"q": "Describe the transport situation in your city using: not much traffic, plenty of, some, no, a lot of.", "ru": "Опиши транспорт в своём городе, используя 4–5 квантификаторов из урока.", "start": "The situation on the roads in my city… There are plenty of…", "model": "The situation on the roads in my city isn't too bad. There are plenty of buses and a lot of taxis, though. There are some cycle lanes, but not many."},
+    {"q": "Compare two quantifiers out loud (e.g. much vs many, or a few vs a bit of).", "ru": "Объясни вслух разницу между much/many и a few/a bit of с примерами.", "start": "We use much with uncountable nouns like…", "model": "We use much and a bit of with uncountable nouns like traffic or trouble. We use many and a few with plural countable nouns like buses or friends."}
+  ],
+  "fix": [
+    {"wrong": "There aren't no buses today.", "ru": "Сегодня нет автобусов.", "a": ["There aren't any buses today.", "There are no buses today."], "why": "В английском нет двойного отрицания: либо aren't any, либо are no."},
+    {"wrong": "There is not many traffic.", "ru": "Трафика немного.", "a": ["There is not much traffic.", "There isn't much traffic."], "why": "traffic — неисчисляемое, поэтому much (не many)."},
+    {"wrong": "There are a bit of buses.", "ru": "Там немного автобусов.", "a": ["There are a few buses.", "There are plenty of buses."], "why": "a bit of — только для неисчисляемых; с buses нужно a few / plenty of."},
+    {"wrong": "A some friends take taxis.", "ru": "Несколько друзей ездят на такси.", "a": ["A few friends take taxis.", "Some friends take taxis."], "why": "Артикль a не ставится перед some; с артиклем — a few."},
+    {"wrong": "Yesterday I choice the bus.", "ru": "Вчера я выбрал автобус.", "a": ["Yesterday I chose the bus."], "why": "choice — существительное («выбор»), а глагол в прошлом — chose."}
+  ],
+  "homework": [
+    {"en": "a lot of / plenty of", "ru": "много / более чем достаточно (с любыми)", "pr": "э лот ов / плэ́н-ти ов", "rule": "Работают и с исчисляемыми (buses, taxis), и с неисчисляемыми (time, traffic).", "ex": "There are always plenty of buses and a lot of taxis.", "exru": "Всегда полно автобусов и много такси."},
+    {"en": "many / a few", "ru": "много / несколько (ТОЛЬКО исчисляемые мн. ч.)", "pr": "мэ́-ни / э фью", "rule": "Только с тем, что можно посчитать: planes, lanes, friends, flights.", "ex": "There are some cycle lanes, but not many. A few friends take taxis.", "exru": "Есть несколько велодорожек, но немного. Несколько друзей ездят на такси."},
+    {"en": "much / a bit of", "ru": "много / немного (ТОЛЬКО неисчисляемые)", "pr": "мач / э бит ов", "rule": "Только с тем, что нельзя посчитать: traffic, hope, trouble (+ a bit of a problem).", "ex": "There isn't much traffic, just a bit of a problem near the centre.", "exru": "Трафика немного, просто небольшая проблема возле центра."},
+    {"en": "some / any / no", "ru": "несколько / какие-нибудь / нет", "pr": "сам / э́-ни / ноу", "rule": "some — утверждения; any — вопросы, отрицания или «любой»; no — без not.", "ex": "There aren't any buses today. There is no underground here.", "exru": "Сегодня нет автобусов. Здесь нет метро."}
+  ],
+  "homeworkInstructions": "Закрепление урока 18 (26.12): выучить шпаргалку квантификаторов (через тире), отработать there is / there are и выбор much/many, some/any/no, a few/a bit of.",
+  "homeworkPractice": {
+    "h1": [
+      {"q": "plenty of", "o": ["много / более чем достаточно", "немного (неисчисл.)", "несколько (исчисл.)"], "a": 0, "why": "plenty of = more than enough, много."},
+      {"q": "a bit of", "o": ["немного / чуть-чуть (неисчисл.)", "много (исчисл.)", "любой"], "a": 0, "why": "a bit of — только для неисчисляемых."},
+      {"q": "a few", "o": ["несколько / немного (исчисл.)", "много (неисчисл.)", "нет / никакой"], "a": 0, "why": "a few — только для исчисляемых во мн. ч."},
+      {"q": "can't afford", "o": ["не могу позволить себе по деньгам", "выбрать вариант", "застрять в пробке"], "a": 0, "why": "afford — позволить себе финансово."}
+    ],
+    "h2": [
+      {"q": "There isn't ___ traffic today.", "o": ["many", "much", "a few"], "a": 1, "why": "traffic — неисчисляемое → much.", "hint": "Uncountable"},
+      {"q": "There aren't ___ buses today.", "o": ["no", "any", "much"], "a": 1, "why": "Отрицание aren't → any.", "hint": "Без двойного отрицания"},
+      {"q": "There are always ___ buses here.", "o": ["plenty of", "a bit of", "much"], "a": 0, "why": "buses — мн. ч. → plenty of.", "hint": "Много автобусов"},
+      {"q": "___ friends take taxis.", "o": ["A few", "A some", "Much"], "a": 0, "why": "С артиклем A только A few.", "hint": "Несколько друзей"}
+    ],
+    "h3": [
+      {"q": "There isn't ___ (much / many) hope.", "a": ["much"], "hint": "hope — неисчисляемое.", "why": "much hope."},
+      {"q": "There are ___ (some / any) cycle lanes here.", "a": ["some"], "hint": "Утверждение.", "why": "some cycle lanes."},
+      {"q": "There is ___ (no / any) parking near the stadium.", "a": ["no"], "hint": "Без not.", "why": "there is no parking."},
+      {"q": "I can take ___ (any / many) bus from this stop.", "a": ["any"], "hint": "Любой автобус.", "why": "any bus."}
+    ],
+    "h4": [
+      {"en": "There is not much traffic.", "ru": "Трафика немного.", "why": "much + неисчисляемое traffic."},
+      {"en": "There are plenty of buses.", "ru": "Здесь полно автобусов.", "why": "plenty of + buses."},
+      {"en": "There is no underground here.", "ru": "Здесь нет метро.", "why": "there is no без двойного отрицания."},
+      {"en": "A few friends take taxis.", "ru": "Несколько друзей ездят на такси.", "why": "a few + мн. ч."}
+    ],
+    "h5": [
+      {"ru": "Трафика немного.", "a": ["There isn't much traffic.", "There is not much traffic."], "why": "much traffic."},
+      {"ru": "Автобусов всегда достаточно.", "a": ["There are always plenty of buses."], "why": "plenty of buses."},
+      {"ru": "Здесь нет метро.", "a": ["There is no underground here.", "There's no underground here."], "why": "There is no underground here."},
+      {"ru": "Я могу сесть на любой автобус.", "a": ["I can take any bus."], "why": "any bus = любой автобус."}
+    ]
+  }
+}

@@ -31762,5 +31762,451 @@
       "ru": "Пока мы ждали, автобус уехал.",
       "source": "Урок 17 — 5 времён и стоп-ошибки"
     }
+  },
+  "18/l3:0": {
+    "accept": [
+      "much"
+    ],
+    "bad": [],
+    "why": "much traffic.",
+    "example": {
+      "en": "There isn't much (much / many) traffic today.",
+      "ru": "traffic — неисчисляемое.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:1": {
+    "accept": [
+      "any"
+    ],
+    "bad": [],
+    "why": "aren't any buses.",
+    "example": {
+      "en": "There aren't any (no / any) buses today.",
+      "ru": "Отрицание aren't → any.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:2": {
+    "accept": [
+      "some"
+    ],
+    "bad": [],
+    "why": "some cycle lanes.",
+    "example": {
+      "en": "There are some (some / any) cycle lanes here.",
+      "ru": "Утверждение → some.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:3": {
+    "accept": [
+      "no"
+    ],
+    "bad": [],
+    "why": "there is no underground.",
+    "example": {
+      "en": "There is no (no / any) underground here.",
+      "ru": "Без not → no.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:4": {
+    "accept": [
+      "plenty of"
+    ],
+    "bad": [],
+    "why": "plenty of buses.",
+    "example": {
+      "en": "There are always plenty of (plenty of / a bit of) buses.",
+      "ru": "Много автобусов.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:5": {
+    "accept": [
+      "chose"
+    ],
+    "bad": [],
+    "why": "choose → chose.",
+    "example": {
+      "en": "Yesterday I chose (choose) the train instead of the bus.",
+      "ru": "Прошедшая форма от choose.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:6": {
+    "accept": [
+      "both"
+    ],
+    "bad": [],
+    "why": "both ... and ...",
+    "example": {
+      "en": "It is used with both (both / how) countable and uncountable nouns.",
+      "ru": "И то, и другое.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l3:7": {
+    "accept": [
+      "afford"
+    ],
+    "bad": [],
+    "why": "can't afford.",
+    "example": {
+      "en": "I can't afford (afford / charge) to take taxis every day.",
+      "ru": "Позволить себе по деньгам.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l4:0": {
+    "accept": [
+      "There is not much traffic today."
+    ],
+    "bad": [],
+    "why": "traffic — неисчисляемое, поэтому is и much.",
+    "example": {
+      "en": "There is not much traffic today.",
+      "ru": "Сегодня не так много пробок.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l4:1": {
+    "accept": [
+      "There are always plenty of buses."
+    ],
+    "bad": [],
+    "why": "plenty of + мн. ч. buses.",
+    "example": {
+      "en": "There are always plenty of buses.",
+      "ru": "Автобусов всегда более чем достаточно.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l4:2": {
+    "accept": [
+      "There are some cycle lanes here."
+    ],
+    "bad": [],
+    "why": "Утверждение → some.",
+    "example": {
+      "en": "There are some cycle lanes here.",
+      "ru": "Здесь есть несколько велодорожек.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l4:3": {
+    "accept": [
+      "There is no underground here."
+    ],
+    "bad": [],
+    "why": "there is no + ед. ч. без двойного отрицания.",
+    "example": {
+      "en": "There is no underground here.",
+      "ru": "Здесь нет метро.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l4:4": {
+    "accept": [
+      "A few friends take taxis."
+    ],
+    "bad": [],
+    "why": "a few + исчисляемые во мн. ч.",
+    "example": {
+      "en": "A few friends take taxis.",
+      "ru": "Несколько друзей ездят на такси.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l4:5": {
+    "accept": [
+      "I can take any bus."
+    ],
+    "bad": [],
+    "why": "any в утверждении = «любой».",
+    "example": {
+      "en": "I can take any bus.",
+      "ru": "Я могу сесть на любой автобус.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l5:0": {
+    "accept": [
+      "There isn't much traffic today.",
+      "There is not much traffic today."
+    ],
+    "bad": [],
+    "why": "traffic — неисчисляемое → isn't much.",
+    "example": {
+      "en": "There isn't much traffic today.",
+      "ru": "Сегодня не так много трафика.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l5:1": {
+    "accept": [
+      "There aren't any buses today.",
+      "There are no buses today.",
+      "There are not any buses today."
+    ],
+    "bad": [],
+    "why": "Либо aren't any, либо are no (без двойного отрицания).",
+    "example": {
+      "en": "There aren't any buses today.",
+      "ru": "Сегодня нет никаких автобусов.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l5:2": {
+    "accept": [
+      "There is no underground here.",
+      "There's no underground here.",
+      "There isn't any underground here."
+    ],
+    "bad": [],
+    "why": "There is no underground here.",
+    "example": {
+      "en": "There is no underground here.",
+      "ru": "Здесь нет метро.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l5:3": {
+    "accept": [
+      "I can't afford to take taxis.",
+      "I cannot afford to take taxis.",
+      "I can't afford taxis."
+    ],
+    "bad": [],
+    "why": "can't afford (+ to V1).",
+    "example": {
+      "en": "I can't afford to take taxis.",
+      "ru": "Я не могу позволить себе ездить на такси.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/l5:4": {
+    "accept": [
+      "Yesterday I chose the train.",
+      "I chose the train yesterday."
+    ],
+    "bad": [],
+    "why": "choose → chose (не choice!).",
+    "example": {
+      "en": "Yesterday I chose the train.",
+      "ru": "Вчера я выбрал поезд.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/fix:0": {
+    "accept": [
+      "There aren't any buses today.",
+      "There are no buses today."
+    ],
+    "bad": [],
+    "why": "В английском нет двойного отрицания: либо aren't any, либо are no.",
+    "example": {
+      "en": "There aren't any buses today.",
+      "ru": "Сегодня нет автобусов.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/fix:1": {
+    "accept": [
+      "There is not much traffic.",
+      "There isn't much traffic."
+    ],
+    "bad": [],
+    "why": "traffic — неисчисляемое, поэтому much (не many).",
+    "example": {
+      "en": "There is not much traffic.",
+      "ru": "Трафика немного.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/fix:2": {
+    "accept": [
+      "There are a few buses.",
+      "There are plenty of buses."
+    ],
+    "bad": [],
+    "why": "a bit of — только для неисчисляемых; с buses нужно a few / plenty of.",
+    "example": {
+      "en": "There are a few buses.",
+      "ru": "Там немного автобусов.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/fix:3": {
+    "accept": [
+      "A few friends take taxis.",
+      "Some friends take taxis."
+    ],
+    "bad": [],
+    "why": "Артикль a не ставится перед some; с артиклем — a few.",
+    "example": {
+      "en": "A few friends take taxis.",
+      "ru": "Несколько друзей ездят на такси.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/fix:4": {
+    "accept": [
+      "Yesterday I chose the bus."
+    ],
+    "bad": [],
+    "why": "choice — существительное («выбор»), а глагол в прошлом — chose.",
+    "example": {
+      "en": "Yesterday I chose the bus.",
+      "ru": "Вчера я выбрал автобус.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h3:0": {
+    "accept": [
+      "much"
+    ],
+    "bad": [],
+    "why": "much hope.",
+    "example": {
+      "en": "There isn't much (much / many) hope.",
+      "ru": "hope — неисчисляемое.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h3:1": {
+    "accept": [
+      "some"
+    ],
+    "bad": [],
+    "why": "some cycle lanes.",
+    "example": {
+      "en": "There are some (some / any) cycle lanes here.",
+      "ru": "Утверждение.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h3:2": {
+    "accept": [
+      "no"
+    ],
+    "bad": [],
+    "why": "there is no parking.",
+    "example": {
+      "en": "There is no (no / any) parking near the stadium.",
+      "ru": "Без not.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h3:3": {
+    "accept": [
+      "any"
+    ],
+    "bad": [],
+    "why": "any bus.",
+    "example": {
+      "en": "I can take any (any / many) bus from this stop.",
+      "ru": "Любой автобус.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h4:0": {
+    "accept": [
+      "There is not much traffic."
+    ],
+    "bad": [],
+    "why": "much + неисчисляемое traffic.",
+    "example": {
+      "en": "There is not much traffic.",
+      "ru": "Трафика немного.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h4:1": {
+    "accept": [
+      "There are plenty of buses."
+    ],
+    "bad": [],
+    "why": "plenty of + buses.",
+    "example": {
+      "en": "There are plenty of buses.",
+      "ru": "Здесь полно автобусов.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h4:2": {
+    "accept": [
+      "There is no underground here."
+    ],
+    "bad": [],
+    "why": "there is no без двойного отрицания.",
+    "example": {
+      "en": "There is no underground here.",
+      "ru": "Здесь нет метро.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h4:3": {
+    "accept": [
+      "A few friends take taxis."
+    ],
+    "bad": [],
+    "why": "a few + мн. ч.",
+    "example": {
+      "en": "A few friends take taxis.",
+      "ru": "Несколько друзей ездят на такси.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h5:0": {
+    "accept": [
+      "There isn't much traffic.",
+      "There is not much traffic."
+    ],
+    "bad": [],
+    "why": "much traffic.",
+    "example": {
+      "en": "There isn't much traffic.",
+      "ru": "Трафика немного.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h5:1": {
+    "accept": [
+      "There are always plenty of buses."
+    ],
+    "bad": [],
+    "why": "plenty of buses.",
+    "example": {
+      "en": "There are always plenty of buses.",
+      "ru": "Автобусов всегда достаточно.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h5:2": {
+    "accept": [
+      "There is no underground here.",
+      "There's no underground here."
+    ],
+    "bad": [],
+    "why": "There is no underground here.",
+    "example": {
+      "en": "There is no underground here.",
+      "ru": "Здесь нет метро.",
+      "source": "Урок 18 — Quantifiers"
+    }
+  },
+  "18/h5:3": {
+    "accept": [
+      "I can take any bus."
+    ],
+    "bad": [],
+    "why": "any bus = любой автобус.",
+    "example": {
+      "en": "I can take any bus.",
+      "ru": "Я могу сесть на любой автобус.",
+      "source": "Урок 18 — Quantifiers"
+    }
   }
 }
